@@ -14,8 +14,8 @@
   <link>https://itihas.review</link>
   <description><![CDATA[]]></description>
   <language>en</language>
-  <pubDate>Sun, 29 Nov 2026 06:21:54 +0000</pubDate>
-  <lastBuildDate>Sun, 29 Nov 2026 06:21:54 +0000</lastBuildDate>
+  <pubDate>Sun, 29 Nov 2026 12:39:55 +0000</pubDate>
+  <lastBuildDate>Sun, 29 Nov 2026 12:39:55 +0000</lastBuildDate>
   <generator>Emacs 31.1 Org-mode 9.8.10</generator>
   <webMaster>nixbld@localhost (itihas)</webMaster>
   <image>
@@ -25,11 +25,20 @@
   </image>
 
   <item>
-    <title>Ahn Pan Seok</title>
+    <title>mezzaluna</title>
+    <link>https://itihas.review/mezzaluna.html</link>
+    <author>nixbld@localhost (itihas)</author>
+    <guid isPermaLink="false">https://itihas.review/mezzaluna.html</guid>
+    <pubDate>Sun, 29 Nov 2026 04:33:00 +0000</pubDate>
+
+    <description><![CDATA[]]></description>
+  </item>
+  <item>
+    <title>Ahn Pan-Seok writes trashy fun melodrama for the people</title>
     <link>https://itihas.review/20261128201923-ahn_pan_seok.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/20261128201923-ahn_pan_seok.html</guid>
-    <pubDate>Sat, 28 Nov 2026 21:37:00 +0000</pubDate>
+    <pubDate>Sat, 28 Nov 2026 22:19:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -912,15 +921,6 @@
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/20221115163402-intention.html</guid>
     <pubDate>Mon, 29 Dec 2025 05:34:00 +0000</pubDate>
-
-    <description><![CDATA[]]></description>
-  </item>
-  <item>
-    <title>conway's law</title>
-    <link>https://itihas.review/20251214234536-conway_s_law.html</link>
-    <author>nixbld@localhost (itihas)</author>
-    <guid isPermaLink="false">https://itihas.review/20251214234536-conway_s_law.html</guid>
-    <pubDate>Sun, 14 Dec 2025 10:26:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>

@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>mezzaluna</title>
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-c:before { content: 'C'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="static/styles/org.css"/>
+<link rel="icon" type="image/x-icon" href="/static/images/favicon.svg">
+</head>
+<body>
+<div id="preamble" class="status">
+<div id="org-div-home-and-up">
+<a accesskey="a" href="index.html"> Home </a> | <a accesskey="a" href="archive.html"> Archive </a>
+</div>
+</div>
+<div id="content" class="content">
+<h1 class="title">mezzaluna</h1>
+<div class="page-meta">
+<span class="page-stage score-seed" title="review score: 0" role="img" aria-label="seed">🌰</span>
+<span class="page-tags">tags: <span class="tag"><span class="inkhaven">inkhaven</span></span></span>
+</div>
+<p>
+My first week living in Goa &ndash; two days after I'd signed the lease, in fact &ndash; I woke up at 5 am.
+</p>
+
+<p>
+I wake up early when I'm happy. Goa rewards this. The weather is cool, blue-grey. The green things take a while to warm up and show themselves to be green; but when they do, oh, they start <i>glowing</i>. Nothing is green like the tropical coasts are green.<sup><a id="fnr.1" class="footref" href="#fn.1" role="doc-backlink">1</a></sup>
+</p>
+
+<p>
+I found a place on Maps that looked recently updated <i>and</i> open &ndash; you must understand, they don't really keep the metadata that well updated out there, that stuff's for the tourists &ndash; and walked out. It was a sourdough place, and the reviews seemed to suggest a personable front-of-house and good food.
+</p>
+
+<p>
+The woman inside saw me before I saw her, and had a whole spiel ready. There was a white-painted iron staircase inside the building, and she walked down into the sea of pink tile; when she caught sight of me, it abruptly became a Broadway-esque <i>descent</i>.
+</p>
+
+<p>
+"Hel-<i>lo</i>, and welcome to [REDACTED]! Have you been here before?" I shook my head. "Well, this is a concept cafe, dedicated to the art of sourdough, which is a natural fermentation process, <i>centuries</i> old. Now &ndash; everything you see here is made by me, and it's all sourdough. Would you like to try some cookies?"
+</p>
+
+<p>
+On and on. The performance was marvelous. It was insane. I didn't know you could do something like this. I may have been easily impressed, and I think at the time I was thinking something like that &ndash; like, <i>this is so unbelievably kitschy</i>, setting myself up to be gently amused, etc.
+</p>
+
+<p>
+Every single fucking thing in that store was delicious. I say this with authority even though I've never tasted the ham bread or the chicken rolls or any of the meat specials, because I have a working nose and I can tell you how hungry they made me.
+</p>
+
+<p>
+I learned that spiel off by heart, just sitting in that cafe, hearing it enough times. I didn't use to know how to make friends with strangers; I took pains to learn and by this time in my life I felt ready to get to know <i>anybody at all</i> who didn't code for a living or manage people who coded for a living. I made friends with her, showed off by being particularly impressed by the sourdough palmiers<sup><a id="fnr.2" class="footref" href="#fn.2" role="doc-backlink">2</a></sup>, asked her about her life.
+</p>
+
+<p>
+Some friends are like winning the lottery. This was her sixth career; highlights I remember of the others:
+</p>
+<ul class="org-ul">
+<li>newsroom showrunner (but the politics were too much to sustain after a decade of it; she got off the treadmill eventually)</li>
+<li>developer (but like back in the 90s, when it was nigh-unheard of in India to be doing this for a living; she taught herself because it was easier to do the job of the folks she was trying to write training modules for than to write the training modules)</li>
+<li>bartender (after she got bored of coding, and decided to free-spirit her way through California for a bit)</li>
+</ul>
+
+<p>
+She'd had a hard life and disliked her family. She lived by herself and made her own rent money, and her place was <i>nice</i>. She had three pet bunny rabbits and an apprentice baker. She had a whole circle of friends; did Toastmasters; danced, sang, was messy, funny. She let me bum cigarettes whenever I wanted, until I told her I was trying to quit; then stopped instantly. When she made a face at me about it, it actually worked on me. I wanted her to respect me.
+</p>
+
+<p>
+I have a hard time respecting older people. Side effect of growing up in the kind of social milieu I have: most folks of my parents' generation and acquaintance were like them. Ambitious in ways that fit with the larger project of the country, of their industries. Doctors and engineers, or people who regretted not being either. Respectable. Fearful. Perfectly, systematically willing to accept and enable the thousand hypocrisies of being the Haves in a country filled to the brim with have-nots.
+</p>
+
+<p>
+I grew up isolated, moving around constantly, assuming that this was the reason I never kept any of my friendships, assuming people made me weak. I worked out for myself how I wanted to live, and lost patience with people who couldn't understand or respect it. I hadn't had much chance, before her, to get to know people who had figured out how to roll their own life <i>for real</i>.
+</p>
+
+<p>
+In the evenings, we'd sit out on Ikea chairs, talking about where we were going and what we wanted. She'd tell me about what she liked and disliked about Goa, and Indian journalism; why she liked Toastmasters and what she was trying to get better at when she went there; her ex, and how the relationship changed when they got divorced.
+</p>
+
+<p>
+I'd tell her about my partner at the time; about what I really wanted to be doing with my time; about how confusing it was, to have arrived at a career and a salary and a life that were all good enough on paper but only to care about living somewhere where I wasn't expected to constantly be somewhere and do something about it. We'd commiserate about what it's like, to come outside your childhood and realize as you looked upon the wider world that you were <i>right</i>, that they were <i>insane</i>, that people everywhere were so much better and yet much the same in so many ways. How it felt to have a chance to rest. To figure out who you even are, once you let yourself take a breather for a bit.
+</p>
+
+<p>
+Once in awhile, someone would come in that she knew. I'd find myself shutting up and sitting quietly while they spoke, like I'd always been instructed to do when my elders were speaking; understanding, finally, why.
+</p>
+
+<p>
+One day, a pizza oven was on the counter in the store. She realized after a day or two that it really needed to live on the sidewalk outside &ndash; there was no way we could dissipate the heat in the indoor space &ndash; so out of a steel stand it went. The pizza did this thing I don't find often &ndash; on the crust, not quite jaguar spots, more like the bubbly, crackly crust of a <i>pain de campagne</i>, sounding like that baguette does when Colette squishes it in Ratatouille &ndash; but inside, airy, chewy, incredibly open crumb. Thin crust, not New York thin but not much thicker. Personal-pan-sized. Vegetables sliced as thin as noodles, crispy where they curled up off the surface of the cheese, soft to the point of melting inside. A dream of Pizza Hut dreamed by an American millenial sleeping off an edible.
+</p>
+
+<p>
+She dusted the spatula with roasted cracked rice, because to do it with cornmeal in India is unforgivably bougie, and for all the vision that went into it, she didn't have the margins for flourishes like that; this wasn't the kind of money-minting project that it might have been if she'd been willing to allocate less of her revenue to the food and more to the marketing.
+</p>
+
+<p>
+But she'd shelled out for a mezzaluna, because this was <i>exactly</i> the kind of project that people do who are in it for the love of the game. The whole cafe existed so it could serve as a pretext to buy and regularly use a nice mezzaluna.
+</p>
+
+<p>
+The sound a mezzaluna makes when it slices into a pizza right out of the oven makes my mouth water just to remember.
+</p>
+
+<p>
+I cafe-sat for her for a month, doing my shitty coder job out of its hot little loft. Her apprentice baker could handle the baking and the admin, and I acted as front of house, delivering the spiel, inviting people to taste the cookies. I learned all the answers to the various allergenic and ethical ingredient considerations. I learned that she was shipping the gluten free loaves to people across the country, which makes sense to me, because good gluten-free bread if you have gluten intolerance is the kind of luxury I could easily see myself exceeding my means over.
+</p>
+
+<p>
+We still talk from time to time. She's bored of the bread, but the bread business is not bored of her yet. She's moved the whole operation to south Goa, which means that it's a fucking pilgrimage to go. People go.
+</p>
+
+<p>
+I want to know what she's been up to lately, and what she gets up to next. I should call. Maybe I will, after posting this.
+</p>
+<div id="outline-container-ID-Backlinks" class="outline-2">
+<h2 id="ID-Backlinks">Backlinks</h2>
+<div class="outline-text-2" id="text-ID-Backlinks">
+</div>
+<ul class="org-ul">
+<li><a href="index.html#ID-3cf4c0b8-c265-42e5-a6df-3efc6e8944f5">Review</a></li>
+</ul>
+</div>
+<div id="footnotes">
+<h2 class="footnotes">Footnotes: </h2>
+<div id="text-footnotes">
+
+<div class="footdef"><sup><a id="fn.1" class="footnum" href="#fnr.1" role="doc-backlink">1</a></sup> <div class="footpara" role="doc-footnote"><p class="footpara">
+there's a moment in <i>the Secret Garden</i> where the main character remembers this. It's all she remembers of living in India: the rains, then overnight a world covered over in green. She used to make "flower beds" out of picked flowers stuck in the dust. What a waste. If you drop a seed on the ground essentially anywhere in India save Rajasthan, it will grow.
+</p></div></div>
+
+<div class="footdef"><sup><a id="fn.2" class="footnum" href="#fnr.2" role="doc-backlink">2</a></sup> <div class="footpara" role="doc-footnote"><p class="footpara">
+good sourdough palmiers exist, btw
+</p></div></div>
+
+
+</div>
+</div></div>
+<div id="postamble" class="status">
+<script data-goatcounter="https://itihas.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</div>
+</body>
+</html>
