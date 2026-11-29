@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Ahn Pan-Seok</title>
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-c:before { content: 'C'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="static/styles/org.css"/>
+<link rel="icon" type="image/x-icon" href="/static/images/favicon.svg">
+</head>
+<body>
+<div id="preamble" class="status">
+<div id="org-div-home-and-up">
+<a accesskey="a" href="index.html"> Home </a> | <a accesskey="a" href="archive.html"> Archive </a>
+</div>
+</div>
+<div id="content" class="content">
+<h1 class="title">Ahn Pan-Seok</h1>
+<div class="page-meta">
+<span class="page-stage score-seed" title="review score: 0" role="img" aria-label="seed">🌰</span>
+</div>
+<p>
+What is even on my mind right now? I'm out of filler. The last packing peanut has fallen out of the box, and is trembling sadly in the breeze, liable to go tumbleweeding off at any moment. It is time to talk about korean dramas, I guess.
+</p>
+
+<p>
+Ahn Pan Seok makes melodramatic daytime TV. He is also a brilliant fucking filmmaker. There is no irony here and if you think there is you have been irrevocably poisoned with the cynicism of the middlebrow bourgeoisie. Let me tell you something; for those of us who live at the edge of the shoreline, loving in doorways coming and going &ndash; in other words, if something makes you desperate enough to be working <i>all the time</i> &ndash; you want <i>love</i> from your TV/ You want <i>drama</i>. You want your 300-calorie-ramen's worth of fake shitty rest to taste like something real, so you want it spicy and full of MSG. You think there's no capacity for <i>art</i> in here? It's one of the cornerstones of what art is <i>for</i> and you think it's beneath your fucking concern?
+</p>
+
+<p>
+I don't know who exactly it is I'm mad at. Maybe the guys who used to make faces at me in college when I tried to talk about what I'd been watching lately. Unclear why I feel the need to respond to those guys with anything further than, "sorry, <i>Friends (1997)</i> is less impressive to me than it is to you, and I'm comfortable with that." But, well, you don't get to choose what gets stuck in your head. I was a desperate, decaying shell of a person in college. I didn't sleep or eat enough. Classes made me feel stupid. Once or twice a month, something would happen at home that I'd have to put everything else on hold for, and it would always feel incredibly stupid and unavoidable at the same time, and the fact that it all made me feel like I was falling apart was my own problem and my own fault. The Korean dramas were what I had, and it often made me feel cavernously lonely to care about them, because nobody else cared, and, you know, it was just one more thing I didn't know how to talk about.
+</p>
+
+<p>
+Look, it goes like this: in the last five minutes of the first episode of <i>Secret Love Affair</i>, we see the female lead adjust her perfect ballerina bun in the left third of the screen, facing a mirror whose surface is blocked by a door. The shot lasts for four or five beats of the music in the background, and we keep moving through the intercuts of her and the male lead. It may be the first moment in the show so far (nearly fifty minutes in) that it's made totally, explicitly clear that she's the female lead of a romance. Until this point it could have been merely a political thriller, even though the marketing has her dramatically swooning in the arms of the male lead. We're sneaking up on the premise, we're being coy. It's too transgressive to state baldly, and way more delicious to keep hinting at, the way the most egregious gossip in your life will spend a whole evening dropping dark hints about something particularly juicy. She takes off her coat in her office to reveal that she's forgotten her skirt, and ties an Hermes scarf over her slip, and instructs her assistant to buy her a new skirt. The decadence! The shine of the silk slip! The way she poses and says, "take a picture"! And my God, the body under there is nothing to scoff at either, now is it?
+</p>
+
+<p>
+There's another <i>Anna Karenina</i>-ish moment where our male lead peers out from behind a heavy stage curtain at her presiding over a piano, and it's unclear which of the two he's feeling lust for. The music rises, orgasmic. His full lips tremble. Is this transcendent or salacious? Yes.
+</p>
+
+<p>
+On Thursday evening, I commandeered a conference room and put this first episode on the big TV in it. I couldn't find a high enough resolution and the sound quality was shit; all the piano came out mangled, the dynamic range squished and the delicate note-decays all tinny. I think this makes it an accurate recreation of my first watching experience. Why do I remember this show in higher def than I saw it? All the precise ways the light hits a glass-makeup face, the lack of sustain pedal usage in the Bach preludes?
+</p>
+
+<p>
+This is one of the magic tricks a good filmmaker can do: to somehow make it so you can fill all of that stuff in. The music, and the cuts, and the staging, and how fast things are moving on screen, and what exactly the soundstage is like when a rich heiress' head is being shoved into a toilet&mdash;
+</p>
+
+<p>
+It's <i>fun</i> to watch with a notebook in hand. I was having so much fun seeing how he built the exposition, how the scenes interlocked with each other in long structured transitions, how it meant that the tension tended to sneak up on you over and over because it always takes you a beat too long to orient to the new thing that's happening. He builds tempo and tension gradually, but this whole transitions thing means he has enough room to play <i>inside</i> a scene that he can somehow tell you that this heiress being held in a toilet is in fact just the sort of thing that happens sometimes in this setting.
+</p>
+
+<p>
+He's managing a huge amount of information, a good amount of plot, and like seven characters whose names and motivations he will need you to know right off the bat. The only reason he can get away with this is because the genre conventions are supporting him. He knows he can appeal to the dissipated, catty daughter; the quiet hypercompetent consigliere; the diamond in the rough; the incompetent, insecure husband.
+</p>
+
+<p>
+It's all the same sort of thing you get in AI-generated (and human-made, for that matter) Chinese vertical dramas. It's just <i>better</i>. It's sexier, smoother, cleverer, more heartfelt. You don't have to do the work of turning yourself off when watching in order to enjoy it.
+</p>
+
+<p>
+Ahn Pan Seok takes the preoccupations of "lowbrow media" seriously. Family, sex, money, power, hypocrisy, unfairness, revenge &ndash; it's all <i>so fun</i>, isn't it? It's <i>so fucking fun</i>. I just really love how much this guy never lost sight of the fun.
+</p>
+
+<p>
+Fuck it, I'm posting this so that I have my posting card for the day, but I think the thing I really want is to be writing a melodrama. Ahn Pan Seok, as much as I care about him and the discipline and respect he brings to his genre, as much as I love his taste for the interstitial details of his character's lives, for the quiet off-beats where you let them break your heart by accident because you didn't see it coming that time &ndash; treat these as loose notes on what I care about, so Ahn Pan Seok can wait a day.
+</p>
+<div id="outline-container-ID-Backlinks" class="outline-2">
+<h2 id="ID-Backlinks">Backlinks</h2>
+<div class="outline-text-2" id="text-ID-Backlinks">
+</div>
+<ul class="org-ul">
+<li><a href="index.html#ID-3cf4c0b8-c265-42e5-a6df-3efc6e8944f5">Review</a></li>
+</ul>
+</div>
+</div>
+<div id="postamble" class="status">
+<script data-goatcounter="https://itihas.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</div>
+</body>
+</html>

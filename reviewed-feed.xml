@@ -14,8 +14,8 @@
   <link>https://itihas.review</link>
   <description><![CDATA[]]></description>
   <language>en</language>
-  <pubDate>Sat, 28 Nov 2026 10:33:44 +0000</pubDate>
-  <lastBuildDate>Sat, 28 Nov 2026 10:33:44 +0000</lastBuildDate>
+  <pubDate>Sun, 29 Nov 2026 05:41:17 +0000</pubDate>
+  <lastBuildDate>Sun, 29 Nov 2026 05:41:17 +0000</lastBuildDate>
   <generator>Emacs 31.1 Org-mode 9.8.10</generator>
   <webMaster>nixbld@localhost (itihas)</webMaster>
   <image>
@@ -25,11 +25,20 @@
   </image>
 
   <item>
+    <title>Ahn Pan Seok</title>
+    <link>https://itihas.review/20261128201923-ahn_pan_seok.html</link>
+    <author>nixbld@localhost (itihas)</author>
+    <guid isPermaLink="false">https://itihas.review/20261128201923-ahn_pan_seok.html</guid>
+    <pubDate>Sat, 28 Nov 2026 21:37:00 +0000</pubDate>
+
+    <description><![CDATA[]]></description>
+  </item>
+  <item>
     <title>postmortems: a brief, opinionated introduction</title>
     <link>https://itihas.review/postmortems_a_brief_opinionated_introduction.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/postmortems_a_brief_opinionated_introduction.html</guid>
-    <pubDate>Fri, 27 Nov 2026 23:39:00 +0000</pubDate>
+    <pubDate>Sat, 28 Nov 2026 02:18:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -147,6 +156,15 @@
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/20260208165301-autobiographical_review.html</guid>
     <pubDate>Sun, 15 Nov 2026 17:21:00 +0000</pubDate>
+
+    <description><![CDATA[]]></description>
+  </item>
+  <item>
+    <title>404</title>
+    <link>https://itihas.review/404.html</link>
+    <author>nixbld@localhost (itihas)</author>
+    <guid isPermaLink="false">https://itihas.review/404.html</guid>
+    <pubDate>Sun, 15 Nov 2026 16:29:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -903,24 +921,6 @@
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/20251214234536-conway_s_law.html</guid>
     <pubDate>Sun, 14 Dec 2025 10:26:00 +0000</pubDate>
-
-    <description><![CDATA[]]></description>
-  </item>
-  <item>
-    <title>Hamiltonian</title>
-    <link>https://itihas.review/hamiltonian.html</link>
-    <author>nixbld@localhost (itihas)</author>
-    <guid isPermaLink="false">https://itihas.review/hamiltonian.html</guid>
-    <pubDate>Fri, 07 Nov 2025 17:08:00 +0000</pubDate>
-
-    <description><![CDATA[]]></description>
-  </item>
-  <item>
-    <title>Ongaro, Diego and Ousterhout, John, In Search of an Understandable Consensus Algorithm (2014)</title>
-    <link>https://itihas.review/ongaroSearchUnderstandableConsensus2025.html</link>
-    <author>nixbld@localhost (itihas)</author>
-    <guid isPermaLink="false">https://itihas.review/ongaroSearchUnderstandableConsensus2025.html</guid>
-    <pubDate>Thu, 06 Nov 2025 21:21:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
