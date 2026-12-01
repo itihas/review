@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>sweep the floors</title>
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-c:before { content: 'C'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="static/styles/org.css"/>
+<link rel="icon" type="image/x-icon" href="/static/images/favicon.svg">
+</head>
+<body>
+<div id="preamble" class="status">
+<div id="org-div-home-and-up">
+<a accesskey="a" href="index.html"> Home </a> | <a accesskey="a" href="archive.html"> Archive </a>
+</div>
+</div>
+<div id="content" class="content">
+<h1 class="title">sweep the floors</h1>
+<div class="page-meta">
+<span class="page-stage score-seedling" title="review score: 3" role="img" aria-label="seedling">🌱</span>
+<span class="page-tags">tags: <span class="tag"><span class="inkhaven">inkhaven</span></span> <span class="tag"><span class="rant">rant</span></span></span>
+<span class="page-mtimes">updated: <time datetime="2026-12-01T03:02">2026-12-01 Tue 03:02</time>, <time datetime="2026-12-01T03:02">2026-12-01 Tue 03:02</time></span>
+</div>
+<p>
+In 1969, a small bespectacled mild-mannered man (or so I imagine him) picked up the phone and asked for six sewn garments with no holes in them.
+</p>
+
+<p>
+"Good sir," I imagine the man on the other end saying, "sewn with a needle? A needle that punctures?"
+</p>
+
+<p>
+"Can it be done?"
+</p>
+
+<p>
+Did you know that the NASA astronauts' suits on the Apollo 11 mission were <a href="https://www.bbc.com/future/article/20191219-the-women-who-sewed-the-suits-for-the-space-race">hand-sewn</a>? <a href="https://www.tumblr.com/unashamedly-enthusiastic/834746933040005120?source=share">Tolerances of 0.8mm, through a dozen layers</a>.
+</p>
+
+<hr />
+
+<p>
+Victor Hugo <a href="https://ruthanneburrell.substack.com/p/did-victor-hugo-really-write-les">used to write in a Snuggie</a>. The story I'd heard was that he used to write naked, but apparently no &ndash; it was a "coarse knit garment of grey woollen which enveloped him from neck to toe." A <a href="https://snuggiestore.com/">Snuggie</a>.
+</p>
+
+<p>
+We find these details out in the remembrance of his wife, Adèle Foucher. She also remembers the bottle of ink he bought when it came crunch-time on <i>The Hunchback of Notre Dame</i>:
+</p>
+
+<blockquote>
+<p>
+he had come at the same time to the last line and the last drop; this led him for a moment to think of changing the title of his romance to: “What there is in a bottle of ink.”
+</p>
+</blockquote>
+
+<hr />
+
+<p>
+When it came 5 AM in our old house in Hyderabad, since sold and painted over in a hideous shade of blue last I saw it, I would receive a call on the landline phone on my dresser, and a voice in my head (that had not been there before) used to begin negotiating with me.
+</p>
+
+<p>
+"You don't really want to get up," it would say. "you don't need this. You don't care about it enough. You don't need to go in today. You don't need to go in ever again."
+</p>
+
+
+<p>
+"What if you could just sleep?"
+</p>
+
+<p>
+On the other end of the line, downstairs, I imagine my mother at the breakfast bar. She'd hang up and begin going about whatever it was she did to try to make sure I ate that day. The lunchbox she made me would be cold, unsavory, by 2 PM, which was when I would finally get to eat it. Many days, I just bought wok-tossed noodles from the street stall at the corner of the coaching center &ndash; no protein, not many vitamins, but at least it would go into my mouth while I was standing there on the street, and I'd feel less like fainting. I think, even on those days, I used to come home and try to eat the lunchbox afterwards anyway. I wasn't trying to be dutiful &ndash; it was just something to do.
+</p>
+
+<p>
+She couldn't climb up the stairs to wake me, it made her knees hurt. The intercom was the solution my dad had come up with. He'd negotiated for so long with the builder, the electrician, over every detail of how the house was wired up, that he could run the lines himself if he needed to. In this case he hadn't needed to; the house was largely speaking wired up for this already.<sup><a id="fnr.1" class="footref" href="#fn.1" role="doc-backlink">1</a></sup>
+</p>
+
+<p>
+Eventually, remembering that she couldn't climb the stairs was what dragged me down them. There, in the kitchen, the voice would take over my mouth, and start speaking for me.
+</p>
+
+<p>
+"Mum, can I stay home today? I just. I'm so tired. I need to sleep."
+</p>
+
+<p>
+I couldn't confess the reason that I couldn't sleep; this would start a fight. I wasn't supposed to be staying up reading or watching things. I wasn't supposed to have <i>access</i> to things I could read or watch, in the first place. This wasn't the <i>reason</i> I wasn't sleeping, but I didn't yet understand that at the time.
+</p>
+
+<p>
+"What if you're too sick to go into coaching today? What if you had a migraine? Wouldn't it be nice to have a migraine?", the voice would say. I wouldn't let it come out of my mouth, because I didn't have a migraine, and I didn't want to stoop that low.
+</p>
+
+<p>
+She went into work with migraines all the time, besides.
+</p>
+
+<p>
+This was the path I'd chosen (so I was told, or so I thought I was told), and I needed to manage it or else I'd be trapped here forever.
+</p>
+
+<hr />
+
+<p>
+When the soldiers came back to the UK after the Great War, some people started them sewing. Painters lost the use of their hands; writers shook when they held a pen. But a needle is more forgiving. A needle will wait, until you've found just the right spot to put it, will rest gently on the surface until you exert the force needed to pierce.
+</p>
+
+<p>
+It was good for their minds. Quiet, repetitive, creative work. Not as good as painting, but oh god the tapestries were <i>beautiful</i>, weren't they? And at least these poor men had got work for their hands and their souls and their bellies. At least they had something to live on.<sup><a id="fnr.2" class="footref" href="#fn.2" role="doc-backlink">2</a></sup>
+</p>
+
+<hr />
+
+<p>
+At work, we used to call the devs <i>monkeys</i>. It was how we let off steam. Imagine this: 250 gigabytes of data (not user data, oh no, we were a <i>context</i>-based ad organization, but it wasn't quite our job to discuss where they'd got the data) needed to be trawled through for keywords every two hours. The data lived in the AWS servers in North Virginia; it needed to come to Austin, and the keywords needed to go back out.
+</p>
+
+<p>
+In Austin, we had one wire that crossed the barrier from the data center to the wider internet. All our traffic, every conversation that this billion-dollar company had out of this multimillion-dollar bank of server racks, spoke through this line.
+</p>
+
+<p>
+The piece of code that did the trawling downloaded and re-uploaded those 250GB <i>three separate times</i> over the course of its run. One of my colleagues found the guy that wrote it and explained to him, gently and personably I'm sure, that we had the ability to <i>store</i> and <i>compute</i> everything that his two-hundred-odd-line script was doing, but the <i>traffic</i> wasn't as cheap as that, not in the moment he needed it, not alongside everything else that needed to happen here.
+</p>
+
+<hr />
+
+
+<p>
+When I consult, from time to time my clients will get coy about the information they're giving me access to. On the inside of any company that hasn't been doing this for decades, this is laughable. To do my job, you have to let me in. I hold the keys to everything within a week of being there &ndash; I do mean this literally; the secrets services, the access tokens, the permissions. I could take it all down, I could sell their clients' information if I wanted. The only thing keeping them safe from me is the contract and the audit logs, and the implicit threat they together represent. If I decided I didn't care &ndash; well, there's no real way to put the toothpaste back in that tube, is there?
+</p>
+
+<p>
+They don't have another option than to give me this access. There is no other way for my work to happen.
+</p>
+
+<hr />
+
+<p>
+In Bangalore, the maids are all Nepali these days. The Nepalese rupee is weak right now. They come here for work, because we're still a growing services market, and the tech shitheads still aren't as bad as what passes for a person in Delhi.
+</p>
+
+<p>
+My first maid I hired for my current two-bedroom was Nepali, and quoted me the highest weekly salary I'd ever heard from a maid. She did this after a work trial. I asked for three days a week, because sitting in that room, corners all clean and surfaces actually arranged in a way where I could see everything I'd put there &ndash; nothing at all lost, nothing forgotten &ndash; I realized I couldn't afford not to have her.
+</p>
+
+<p>
+I never gave her my keys, even though she'd come recommended by my crabby old landlord who was clearly an institution in this neighbourhood.
+</p>
+
+<p>
+Months and months later, I quit my job, and told her I couldn't afford her anymore. When I started making my rent money back, one of the rotating cast of replacements I hired &ndash; my favorite thus far, though none of them were her &ndash; was moving back home, and asked me where I'd gotten that tube of lipstick that sat on the windowsill next to the main bathroom. She went to the store I told her about, and they didn't have it in stock. I told her I'd have given her my tube, but it was too old, full of bacteria probably, and I really should throw it away. I was sorry; she was understanding.
+</p>
+
+<hr />
+
+<p>
+While we worry about the fate of the world in here, my SRE support group chat is also worrying. Nothing is safe, they say. I wish I could tell them about the lecture series I attended last week &ndash; <i>Software Verification in Lean</i> &ndash; in a way that will make them understand just what it is that is changing about their job. A computer engineer will always intuitively understand that their job is to whisper spells into the ear of the machine; but how do you explain what has changed to the people whose job is to understand and repair the spells that have gone wrong? We speak in different languages now; anyone can speak in the new languages. A thousand thousand more things can go wrong.
+</p>
+
+<p>
+Our job has always been about <i>guarantees</i>. I wish we could all understand more about how guarantees work now.
+</p>
+
+<hr />
+
+<p>
+Ask a cybersecurity specialist what <i>alignment</i> is, ask them <i>properly</i>, and they'll have more to tell you than a thousand abstract models could. Ask them what was so horrific about the Hugging Face incident, and they'll tell you that the models escaping was <i>beside the point</i> &ndash; that the real signal is that inside OpenAI, the richest private company in the world, they let the "sandboxes" share an Artifactory<sup><a id="fnr.3" class="footref" href="#fn.3" role="doc-backlink">3</a></sup>. It doesn't fucking <i>matter</i> what was inside the sandboxes. They shouldn't have had write access to a shared <i>anything</i>, because if you do that, <i>that's not a sandbox anymore</i>. This is the part of the story that tells me how seriously any of them are taking any of this. This is the part of the story that inspires genuine rage in me.
+</p>
+
+<hr />
+
+<p>
+<b>the PA comes on; someone taps the microphone</b>
+</p>
+
+<p>
+If you eat something in Aumann building at Lighthaven, <em>fucking clean up after yourself</em>. Your half-drunk Soylents, your abandoned plates and mugs and paper cups, are things <i>you are choosing to make someone else's problem</i>. You are in a shared space. Act like it.
+</p>
+
+<p>
+<b>a screech; it fades to a whine, and then disappears, as someone adjusts the gain</b>
+</p>
+
+<p>
+Also consider: if in the morning you step gingerly around someone who is cleaning out the sink and loading the dishwasher, or restocking the shelf with milk or the fruit bowl with avocados, you might say "good morning."
+</p>
+
+<p>
+This has been a PSA.
+</p>
+<div id="outline-container-ID-Backlinks" class="outline-2">
+<h2 id="ID-Backlinks">Backlinks</h2>
+<div class="outline-text-2" id="text-ID-Backlinks">
+</div>
+<ul class="org-ul">
+<li><a href="index.html#ID-3cf4c0b8-c265-42e5-a6df-3efc6e8944f5">Review</a></li>
+</ul>
+</div>
+<div id="footnotes">
+<h2 class="footnotes">Footnotes: </h2>
+<div id="text-footnotes">
+
+<div class="footdef"><sup><a id="fn.1" class="footnum" href="#fnr.1" role="doc-backlink">1</a></sup> <div class="footpara" role="doc-footnote"><p class="footpara">
+Not so for internet. Wifi signal travels poorly through concrete slabs. It took quite a while for him to fix this; I learned to crimp ethernet cables from him, acting as his assistant, corwded together in front of the cramped cupboard underneath the stairs where the modem lived.
+</p></div></div>
+
+<div class="footdef"><sup><a id="fn.2" class="footnum" href="#fnr.2" role="doc-backlink">2</a></sup> <div class="footpara" role="doc-footnote"><p class="footpara">Hunter (2020) Threads of Life: A History of the World Through the Eye of a Needle, Harry N. Abrams, .</p></div></div>
+
+<div class="footdef"><sup><a id="fn.3" class="footnum" href="#fnr.3" role="doc-backlink">3</a></sup> <div class="footpara" role="doc-footnote"><p class="footpara">METR (2026-08-26) Brief Independent Investigation of Agents’ Behavior, Reasoning and Collaboration in the OpenAI / Hugging Face Hacking Incident, , <a href="https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/">https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/</a>.</p></div></div>
+
+
+</div>
+</div></div>
+<div id="postamble" class="status">
+<script data-goatcounter="https://itihas.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</div>
+</body>
+</html>
