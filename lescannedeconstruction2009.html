@@ -207,7 +207,7 @@
 <span class="page-stage score-seed" title="review score: 0" role="img" aria-label="seed">🌰</span>
 <span class="page-mtimes">updated: <time datetime="2024-12-25T15:54">2024-12-25 Wed 15:54</time></span>
 </div>
-<div class="page-refs" id="orgc6722c1">
+<div class="page-refs" id="org6c9fd73">
 <p>
 <span class="page-refs-label">refs:</span></p>
 <ul class="org-ul">
@@ -250,7 +250,7 @@ Coinductive definitions (for extensional games):
 
 <p>
 Game := Payoff | Agent Game Game
-Strategy := Payoff | Left <a id="org24e40ca"></a> | Right <a id="org9d496fe"></a>
+Strategy := Payoff | Left <a id="org21d023f"></a> | Right <a id="org4f91b1b"></a>
 </p>
 
 
@@ -273,11 +273,11 @@ s2u  s:Strategy a:Agent u:Utility : Pred := cases s of
 </tr>
 
 <tr>
-<td class="org-left">Left : s2u sl a u =&gt; s2u <a id="orgd0c082d"></a> u</td>
+<td class="org-left">Left : s2u sl a u =&gt; s2u <a id="org69cf80c"></a> u</td>
 </tr>
 
 <tr>
-<td class="org-left">Right : s2u sr a u =&gt; s2u <a id="org1e857c8"></a> u</td>
+<td class="org-left">Right : s2u sr a u =&gt; s2u <a id="org2c543ae"></a> u</td>
 </tr>
 </tbody>
 </table>
@@ -302,11 +302,11 @@ lleaf s: Strategy := cases s of
 </tr>
 
 <tr>
-<td class="org-left">Left  : lleaf sl =&gt; lleaf <a id="org0666d35"></a></td>
+<td class="org-left">Left  : lleaf sl =&gt; lleaf <a id="org50f6709"></a></td>
 </tr>
 
 <tr>
-<td class="org-left">Right  : lleaf sr =&gt; lleaf <a id="orgdd6ae5d"></a></td>
+<td class="org-left">Right  : lleaf sr =&gt; lleaf <a id="org58657e8"></a></td>
 </tr>
 </tbody>
 </table>
@@ -326,7 +326,7 @@ alleaf s: Strategy := cases s of
 </tr>
 
 <tr>
-<td class="org-left"><a id="orgee43061"></a> : lleaf <a id="orgb81ce98"></a> and alleaf sl and alleaf sr</td>
+<td class="org-left"><a id="org5b11a9d"></a> : lleaf <a id="orge8f8a25"></a> and alleaf sl and alleaf sr</td>
 </tr>
 </tbody>
 </table>
