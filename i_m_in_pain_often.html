@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>i'm in pain often</title>
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-c:before { content: 'C'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="static/styles/org.css"/>
+<link rel="icon" type="image/x-icon" href="/static/images/favicon.svg">
+</head>
+<body>
+<div id="preamble" class="status">
+<div id="org-div-home-and-up">
+<a accesskey="a" href="index.html"> Home </a> | <a accesskey="a" href="archive.html"> Archive </a>
+</div>
+</div>
+<div id="content" class="content">
+<h1 class="title">i'm in pain often</h1>
+<div class="page-meta">
+<span class="page-stage score-seedling" title="review score: 2" role="img" aria-label="seedling">🌱</span>
+<span class="page-tags">tags: <span class="tag"><span class="inkhaven">inkhaven</span></span></span>
+<span class="page-mtimes">updated: <time datetime="2026-12-04T23:35">2026-12-04 Fri 23:35</time>, <time datetime="2026-12-04T23:35">2026-12-04 Fri 23:35</time></span>
+</div>
+<p>
+(part one)
+</p>
+
+<p>
+I learned how bodies work two ways:
+</p>
+
+<ul class="org-ul">
+<li>I love my body and it hurts all the time. Touching it, with my hands and with tools and with hot water, sometimes helps it feel better, and usually helps me understand what is going wrong.</li>
+<li>I love touching people, and I can learn people through my hands the same way I can learn myself. Sometimes, I understand what hurts, and can make it better. Sometimes, I understand what hurts and can at least tell them what I've learned, even if I can't make it better.</li>
+</ul>
+
+
+<hr />
+
+<p>
+The trouble with bodies is that their insides and their outsides are different.
+</p>
+
+<p>
+<i>I</i> can see how you hold your neck, and what that tells me about your breathing, and where in your forearm I'd guess it would hurt to dig my thumb into. <i>You</i> are the one feeling the tension, the breathless-<i>ness</i> (not enough room to think, not enough space in your field of vision, not-exactly-sleepy, tightness across your chest).
+</p>
+
+<p>
+To marry these two sources together, we gotta go back and forth a bit.
+</p>
+
+<hr />
+
+<p>
+When I put my thumbs into the spot at the bottom edge of the ridge of bone on a friend's scapula, I'm usually hunched over, my own back and shoulders screaming. My hands hurt. My elbows hurt. Everything hurts.
+</p>
+
+<p>
+When I tell people to breathe into my hands at their sides, I breathe with them.
+</p>
+
+<p>
+There is no other way I know of to teach breath than to breathe-with. I can tell someone that there is air left in their lungs, and this is okay; but I can <i>prove</i> it to them by mirroring them until they mirror me back and showing them where it is is and how to let it out. If I can do it, their body reasons, they can do it.
+</p>
+
+<p>
+I see their scalenes relax, where they disappear into the corner of their jaw. I hear where their breath starts rasping over the front of their windpipe, airways a little wider, the whole project of keeping the beautiful meatbag supplied with oxygen just a little bit easier, just a little bit less scary.
+</p>
+
+<p>
+And this? This is <i>fantastic</i>. This is Good.
+</p>
+
+<hr />
+
+<p>
+I have a bag of tricks, like any craftsman. I find the art in the moment when I meet their eyes, where nothing that might be made unsafe is allowed in for a moment, just a moment, and I see what it is I leave them with as I watch them learn something about themselves.
+</p>
+
+<hr />
+
+<p>
+I don't care for myself the way I care for other people. I don't empty out my lungs.
+</p>
+
+<p>
+There's this shitty story I remember from (I think) the Panchatantra about a mother who takes her kid to a local guru, asking the wis eman to tell the kid not to eat so many sweets. The man asked her to do nothing, and bring him back in a week; she she brings him back, he tells teh kid, "don't eat sweets, kid"; and the kid says, "okay," and stops. She asks him (it's unspecified whether she waits to see if the kid actually follows through, or asks in the moment; but one must imagine her surprised even her child's mere acquiescence on this subject), IIRC, "WTF?" He replies, "I love sweets. I had to give them up for a week, really feel how hard it was, to be able to speak on the subject." My Chinmaya Mission copy of the Panchatantra as a child would have had a blazon at the bottom:
+</p>
+
+<p>
+MORAL OF THIS STORY
+</p>
+
+<p>
+"PRACTICE WHAT YOU PREACH"
+</p>
+
+
+<p>
+I hated it so, so, so much. It was just outright magical thinking. The only moral that could be used by a child to turn the tables on their parent, and so obviously the story they defanged hardest.
+</p>
+
+<p>
+I mean, obviously I'm not walking that back. It's just that I <i>am</i> sort of a magical thinker now. I've had a lot more time and life since then to think about feedback loops and fixpoints and the seemingly nonlocal effects that seem to happen inside frames that don't carve reality at the joints; I now understand that the causal trajectories moving through a given situation are sometimes nonobvious.
+</p>
+
+<p>
+Maybe it wasn't even the Panchatantra; maybe it's just  a bastardisation of it, or some other source entirely. But it has the structure of something that maybe matters a bit.
+</p>
+
+<hr />
+
+<p>
+One obvious concrete application of the above: how am I supposed to make a claim about other people's pain if I'm in pain? <i>If I'm so smart, why ain't I rich?</i>
+</p>
+
+<hr />
+
+<p>
+Well. lots of reasons. Pain is many things. (see forthcoming post.<sup><a id="fnr.1" class="footref" href="#fn.1" role="doc-backlink">1</a></sup>) As I learn something about myself, I fix it; newer subtler things come up.
+</p>
+
+<p>
+But also, well, I know the answer to this question: there are only so many ways I can reach my own back.
+</p>
+
+<p>
+Alas, for it's a trust issue.
+</p>
+
+<p>
+Since it's 23:34 and I have to post, I get to chicken out of at least a few hours before I have to write about the trust issue.
+</p>
+<div id="outline-container-ID-Backlinks" class="outline-2">
+<h2 id="ID-Backlinks">Backlinks</h2>
+<div class="outline-text-2" id="text-ID-Backlinks">
+</div>
+<ul class="org-ul">
+<li><a href="index.html#ID-3cf4c0b8-c265-42e5-a6df-3efc6e8944f5">Review</a></li>
+</ul>
+</div>
+<div id="footnotes">
+<h2 class="footnotes">Footnotes: </h2>
+<div id="text-footnotes">
+
+<div class="footdef"><sup><a id="fn.1" class="footnum" href="#fnr.1" role="doc-backlink">1</a></sup> <div class="footpara" role="doc-footnote"><p class="footpara">
+and also <a href="https://painscience.com">painscience.com</a>, for a starter pack. 
+</p></div></div>
+
+
+</div>
+</div></div>
+<div id="postamble" class="status">
+<script data-goatcounter="https://itihas.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</div>
+</body>
+</html>
