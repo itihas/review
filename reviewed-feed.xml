@@ -14,8 +14,8 @@
   <link>https://itihas.review</link>
   <description><![CDATA[]]></description>
   <language>en</language>
-  <pubDate>Sun, 06 Dec 2026 06:48:58 +0000</pubDate>
-  <lastBuildDate>Sun, 06 Dec 2026 06:48:58 +0000</lastBuildDate>
+  <pubDate>Sun, 06 Dec 2026 07:04:04 +0000</pubDate>
+  <lastBuildDate>Sun, 06 Dec 2026 07:04:04 +0000</lastBuildDate>
   <generator>Emacs 31.1 Org-mode 9.8.10</generator>
   <webMaster>nixbld@localhost (itihas)</webMaster>
   <image>
@@ -24,6 +24,15 @@
     <link>https://itihas.review</link>
   </image>
 
+  <item>
+    <title>braitenberg vehicles</title>
+    <link>https://itihas.review/braitenberg_vehicles.html</link>
+    <author>nixbld@localhost (itihas)</author>
+    <guid isPermaLink="false">https://itihas.review/braitenberg_vehicles.html</guid>
+    <pubDate>Sat, 05 Dec 2026 22:42:00 +0000</pubDate>
+
+    <description><![CDATA[]]></description>
+  </item>
   <item>
     <title>An opinionated guide to napping on purpose, and other sleephacking tips and tricks</title>
     <link>https://itihas.review/an_opinionated_guide_to_napping_on_purpose_and_other_sleephacking_tips_and_tricks.html</link>
@@ -911,15 +920,6 @@
     <link>https://itihas.review/link_rot_terence_eden_s_blog.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/link_rot_terence_eden_s_blog.html</guid>
-    <pubDate>Sat, 03 Jan 2026 17:17:00 +0000</pubDate>
-
-    <description><![CDATA[]]></description>
-  </item>
-  <item>
-    <title>Ramanujam, Ramaswamy and Simon, Sunil, A Logical Structure for Strategies</title>
-    <link>https://itihas.review/ramanujamlogical2008.html</link>
-    <author>nixbld@localhost (itihas)</author>
-    <guid isPermaLink="false">https://itihas.review/ramanujamlogical2008.html</guid>
     <pubDate>Sat, 03 Jan 2026 17:17:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
