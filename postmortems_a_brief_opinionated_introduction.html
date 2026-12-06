@@ -198,14 +198,14 @@
 <body>
 <div id="preamble" class="status">
 <div id="org-div-home-and-up">
-<a accesskey="a" href="index.html"> Home </a> | <a accesskey="a" href="archive.html"> Archive </a>
+<a accesskey="a" href="./"> Home </a> | <a accesskey="a" href="archive"> Archive </a>
 </div>
 </div>
 <div id="content" class="content">
 <h1 class="title">postmortems: a brief, opinionated introduction</h1>
 <div class="page-meta">
 <span class="page-stage score-budding" title="review score: 4" role="img" aria-label="budding">🌿</span>
-<span class="page-tags">tags: <span class="tag"><span class="inkhaven">inkhaven</span></span> <span class="tag"><span class="explainerposting">explainerposting</span></span></span>
+<span class="page-tags">tags: <a class="tag" href="tag-inkhaven"><span class="inkhaven">inkhaven</span></a> <a class="tag" href="tag-explainerposting"><span class="explainerposting">explainerposting</span></a></span>
 <span class="page-mtimes">updated: <time datetime="2026-11-28T02:18">2026-11-28 Sat 02:18</time>, <time datetime="2026-11-27T23:39">2026-11-27 Fri 23:39</time></span>
 </div>
 <p>
@@ -242,9 +242,9 @@ Well&hellip;nothing. When asked in isolation, when one finds the room in one's h
 <li>I care about this and I care that it's costing me something to mess it up.</li>
 <li>I <i>actually want to know</i> what's going wrong.<sup><a id="fnr.1" class="footref" href="#fn.1" role="doc-backlink">1</a></sup></li>
 </ul>
-<div id="outline-container-ID-blameless postmortems" class="outline-2">
-<h2 id="ID-blameless postmortems">blameless postmortems</h2>
-<div class="outline-text-2" id="text-ID-blameless postmortems">
+<div id="outline-container-blameless-postmortems" class="outline-2">
+<h2 id="blameless-postmortems">blameless postmortems</h2>
+<div class="outline-text-2" id="text-blameless-postmortems">
 <p>
 I want to write something sometime soon about the beating heart behind many kinds of corporate paperwork. Bureaucrats, you might be surprised to find, are humans. Lots of what they do has to be shaped around their fallible squishy meatbag selves for the larger apparatus of the Bureaucracy to work.
 </p>
@@ -270,9 +270,9 @@ How do you make it safe for the guy that pushed the breaking change to raise his
 </p>
 </div>
 </div>
-<div id="outline-container-ID-blame" class="outline-2">
-<h2 id="ID-blame">blame</h2>
-<div class="outline-text-2" id="text-ID-blame">
+<div id="outline-container-blame" class="outline-2">
+<h2 id="blame">blame</h2>
+<div class="outline-text-2" id="text-blame">
 <p>
 The answer is very easy and surprisingly unintuitive: you can't do blame.
 </p>
@@ -322,13 +322,13 @@ Blame is a <i>social</i> inference machine saying:
 </p>
 </div>
 </div>
-<div id="outline-container-ID-An illustration" class="outline-2">
-<h2 id="ID-An illustration">An illustration</h2>
-<div class="outline-text-2" id="text-ID-An illustration">
+<div id="outline-container-an-illustration" class="outline-2">
+<h2 id="an-illustration">An illustration</h2>
+<div class="outline-text-2" id="text-an-illustration">
 </div>
-<div id="outline-container-ID-My flight error rates" class="outline-3">
-<h3 id="ID-My flight error rates">My flight error rates</h3>
-<div class="outline-text-3" id="text-ID-My flight error rates">
+<div id="outline-container-my-flight-error-rates" class="outline-3">
+<h3 id="my-flight-error-rates">My flight error rates</h3>
+<div class="outline-text-3" id="text-my-flight-error-rates">
 <p>
 Of the flights I've taken in the last year, 36% of them had something go wrong. Mostly these are day-of incidents, unlike this latest one, which is a booking error. It's also a <i>more esoteric</i> booking error than my last one: instead of straightforwardly getting a known-and-publicized date wrong, I failed to check for an implicit constraint before scheduling.
 </p>
@@ -342,21 +342,21 @@ I'd like to allocate less of my time and money to this problem. I care about thi
 </p>
 </div>
 </div>
-<div id="outline-container-ID-This incident's postmortem" class="outline-3">
-<h3 id="ID-This incident's postmortem">This incident's postmortem</h3>
-<div class="outline-text-3" id="text-ID-This incident's postmortem">
+<div id="outline-container-this-incident-s-postmortem" class="outline-3">
+<h3 id="this-incident-s-postmortem">This incident's postmortem</h3>
+<div class="outline-text-3" id="text-this-incident-s-postmortem">
 </div>
-<div id="outline-container-ID-executive summary" class="outline-4">
-<h4 id="ID-executive summary">executive summary</h4>
-<div class="outline-text-4" id="text-ID-executive summary">
+<div id="outline-container-executive-summary" class="outline-4">
+<h4 id="executive-summary">executive summary</h4>
+<div class="outline-text-4" id="text-executive-summary">
 <p>
 A flight out was booked and then a role in a play was accepted, that happened after the date of departure. Upon noticing this information, the flight's date was changed to be after the date of the play.
 </p>
 </div>
 </div>
-<div id="outline-container-ID-event log" class="outline-4">
-<h4 id="ID-event log">event log</h4>
-<div class="outline-text-4" id="text-ID-event log">
+<div id="outline-container-event-log" class="outline-4">
+<h4 id="event-log">event log</h4>
+<div class="outline-text-4" id="text-event-log">
 <ul class="org-ul">
 <li>On the 15th of November, I decided to fly out on 9th December, before the formal end of Inkhaven, and booked my return ticket accordingly.</li>
 <li>I later participated in auditions for an event that was due to happen at the end of Inkhaven, and was accepted for the part.</li>
@@ -367,9 +367,9 @@ A flight out was booked and then a role in a play was accepted, that happened af
 </ul>
 </div>
 </div>
-<div id="outline-container-ID-impact" class="outline-4">
-<h4 id="ID-impact">impact</h4>
-<div class="outline-text-4" id="text-ID-impact">
+<div id="outline-container-impact" class="outline-4">
+<h4 id="impact">impact</h4>
+<div class="outline-text-4" id="text-impact">
 <ul class="org-ul">
 <li>42k INR. Per my SLO<sup><a id="fnr.2" class="footref" href="#fn.2" role="doc-backlink">2</a></sup>, that's my error budget for the six-month window gone. We're now in freeze-mode &ndash; do what works, make no changes unless <i>clearly obviously Pareto improvements</i> &ndash; until the end of March.</li>
 <li>Maybe 30 minutes total of time spent exploring my options, finding the alternative flight, getting the booking reviewed.</li>
@@ -377,9 +377,9 @@ A flight out was booked and then a role in a play was accepted, that happened af
 </ul>
 </div>
 </div>
-<div id="outline-container-ID-root cause" class="outline-4">
-<h4 id="ID-root cause">root cause</h4>
-<div class="outline-text-4" id="text-ID-root cause">
+<div id="outline-container-root-cause" class="outline-4">
+<h4 id="root-cause">root cause</h4>
+<div class="outline-text-4" id="text-root-cause">
 <p>
 I hadn't noticed how bad a problem this was until this incident. I had an implicit playbook, not an explicit one. I've made an explicit one in the wake of this, just in case it works better; we'll see how useful it ends up being.
 </p>
@@ -401,9 +401,9 @@ For now, let's call this missing skill <em>time anaphora</em>: the ability to re
 </p>
 </div>
 </div>
-<div id="outline-container-ID-What went well" class="outline-4">
-<h4 id="ID-What went well">What went well</h4>
-<div class="outline-text-4" id="text-ID-What went well">
+<div id="outline-container-what-went-well" class="outline-4">
+<h4 id="what-went-well">What went well</h4>
+<div class="outline-text-4" id="text-what-went-well">
 <ul class="org-ul">
 <li>Precommitments worked; they ensured the problem remained salient in my mind.</li>
 <li>I found the new tickets and costed everything out quickly.</li>
@@ -412,9 +412,9 @@ For now, let's call this missing skill <em>time anaphora</em>: the ability to re
 </ul>
 </div>
 </div>
-<div id="outline-container-ID-Where we got lucky" class="outline-4">
-<h4 id="ID-Where we got lucky">Where we got lucky</h4>
-<div class="outline-text-4" id="text-ID-Where we got lucky">
+<div id="outline-container-where-we-got-lucky" class="outline-4">
+<h4 id="where-we-got-lucky">Where we got lucky</h4>
+<div class="outline-text-4" id="text-where-we-got-lucky">
 <ul class="org-ul">
 <li>If I hadn't seen the Substack note, I might not have noticed until much later.</li>
 <li>Japan Airlines prefers to sell out rather than gouge, and this means that I was very lucky to have a return flight available for rebooking at all.</li>
@@ -422,9 +422,9 @@ For now, let's call this missing skill <em>time anaphora</em>: the ability to re
 </ul>
 </div>
 </div>
-<div id="outline-container-ID-What could have gone better" class="outline-4">
-<h4 id="ID-What could have gone better">What could have gone better</h4>
-<div class="outline-text-4" id="text-ID-What could have gone better">
+<div id="outline-container-what-could-have-gone-better" class="outline-4">
+<h4 id="what-could-have-gone-better">What could have gone better</h4>
+<div class="outline-text-4" id="text-what-could-have-gone-better">
 <ul class="org-ul">
 <li>I had a pretty strong revealed preference to be here until the end of Inkhaven, that I could have priced for myself earlier on.</li>
 <li>I could have asked after the dates.</li>
@@ -432,21 +432,21 @@ For now, let's call this missing skill <em>time anaphora</em>: the ability to re
 </ul>
 </div>
 </div>
-<div id="outline-container-ID-Next steps" class="outline-4">
-<h4 id="ID-Next steps">Next steps</h4>
-<div class="outline-text-4" id="text-ID-Next steps">
+<div id="outline-container-next-steps" class="outline-4">
+<h4 id="next-steps">Next steps</h4>
+<div class="outline-text-4" id="text-next-steps">
 <ul class="org-ul">
 <li>I'm going to have a 44h journey and will be <i>wiped</i> when I land. I'm going to have to set up some serious recovery plans for when I land. Preliminary notes: white tea, clean laundry, zero-effort low-challenge meal plan, time with friends, TV show queued up to stare at mindlessly for a few hours.</li>
 <li>I should probably schedule my visa biometric appointment in advance, for a few days after I land, so that I don't have to do that task in the recovery window, and to give me an ironclad reason to climb out of bed eventually and see the sun, because that helps.</li>
 <li>The spreadsheet I ended up dumping the flight incident data into could stand to become a proper vibed-up app or website for me to keep logging into, because nothing helps you get motivated to fix a problem like an SLO to get number-go-up about.</li>
-<li>generally speaking, I tend to transition into implicit models after using explicit ones as a crutch. This is how <a href="20260208163910-gutcraft_a_prospective.html#ID-0901186b-0496-4e7c-a507-223464e629fd">Gutcraft</a> ended up going: it gave me a language to talk about my gut problems in, and that was most of what I ended up keeping around. Meanwhile the optimization pressure that it could have been placing on me just withered away naturally. I wonder whether that's a bug or a feature.</li>
+<li>generally speaking, I tend to transition into implicit models after using explicit ones as a crutch. This is how <a href="20260208163910-gutcraft_a_prospective">Gutcraft</a> ended up going: it gave me a language to talk about my gut problems in, and that was most of what I ended up keeping around. Meanwhile the optimization pressure that it could have been placing on me just withered away naturally. I wonder whether that's a bug or a feature.</li>
 </ul>
 </div>
 </div>
 </div>
-<div id="outline-container-ID-the form of this form of form[fn:3] (and the function thereof)" class="outline-3">
-<h3 id="ID-the form of this form of form[fn:3] (and the function thereof)">the form of this form of form<sup><a id="fnr.3" class="footref" href="#fn.3" role="doc-backlink">3</a></sup> (and the function thereof)</h3>
-<div class="outline-text-3" id="text-ID-the form of this form of form[fn:3] (and the function thereof)">
+<div id="outline-container-the-form-of-this-form-of" class="outline-3">
+<h3 id="the-form-of-this-form-of">the form of this form of form<sup><a id="fnr.3" class="footref" href="#fn.3" role="doc-backlink">3</a></sup> (and the function thereof)</h3>
+<div class="outline-text-3" id="text-the-form-of-this-form-of">
 <p>
 With some elisions and personal riffs, this is more or less the form in which I've written up dozens of these little guys. Why are they like that? Let's spend some time with it.
 </p>
@@ -501,12 +501,12 @@ Like I said: postmortems are a very humane document.
 </div>
 </div>
 </div>
-<div id="outline-container-ID-Backlinks" class="outline-3">
-<h3 id="ID-Backlinks">Backlinks</h3>
-<div class="outline-text-3" id="text-ID-Backlinks">
+<div id="outline-container-backlinks" class="outline-3">
+<h3 id="backlinks">Backlinks</h3>
+<div class="outline-text-3" id="text-backlinks">
 </div>
 <ul class="org-ul">
-<li><a href="index.html#ID-3cf4c0b8-c265-42e5-a6df-3efc6e8944f5">Review</a></li>
+<li><a href="index">Review</a></li>
 </ul>
 </div>
 <div id="footnotes">

@@ -198,19 +198,19 @@
 <body>
 <div id="preamble" class="status">
 <div id="org-div-home-and-up">
-<a accesskey="a" href="index.html"> Home </a> | <a accesskey="a" href="archive.html"> Archive </a>
+<a accesskey="a" href="./"> Home </a> | <a accesskey="a" href="archive"> Archive </a>
 </div>
 </div>
 <div id="content" class="content">
 <h1 class="title"><code>cycle-themes</code> kill buffers bug</h1>
 <div class="page-meta">
 <span class="page-stage score-seed" title="review score: 0" role="img" aria-label="seed">🌰</span>
-<span class="page-tags">tags: <span class="tag"><span class="debugging">debugging</span></span> <span class="tag"><span class="elisp">elisp</span></span> <span class="tag"><span class="emacs">emacs</span></span></span>
+<span class="page-tags">tags: <a class="tag" href="tag-debugging"><span class="debugging">debugging</span></a> <a class="tag" href="tag-elisp"><span class="elisp">elisp</span></a> <a class="tag" href="tag-emacs"><span class="emacs">emacs</span></a></span>
 <span class="page-mtimes">updated: <time datetime="2025-01-21T12:25">2025-01-21 Tue 12:25</time></span>
 </div>
-<div id="outline-container-ID-description" class="outline-2">
-<h2 id="ID-description">description</h2>
-<div class="outline-text-2" id="text-ID-description">
+<div id="outline-container-description" class="outline-2">
+<h2 id="description">description</h2>
+<div class="outline-text-2" id="text-description">
 <p>
 When running cycle-themes, I'd get prompted:
 </p>
@@ -222,9 +222,9 @@ The current server still has clients; delete them?
 </blockquote>
 </div>
 </div>
-<div id="outline-container-ID-what it ended up being" class="outline-2">
-<h2 id="ID-what it ended up being">what it ended up being</h2>
-<div class="outline-text-2" id="text-ID-what it ended up being">
+<div id="outline-container-what-it-ended-up-being" class="outline-2">
+<h2 id="what-it-ended-up-being">what it ended up being</h2>
+<div class="outline-text-2" id="text-what-it-ended-up-being">
 <p>
 makes a call to , which in turn runs:
 </p>
@@ -239,28 +239,28 @@ Some of the variables in question are also minor modes, among them . Which for s
 </p>
 </div>
 </div>
-<div id="outline-container-ID-fixed it by" class="outline-2">
-<h2 id="ID-fixed it by">fixed it by</h2>
-<div class="outline-text-2" id="text-ID-fixed it by">
+<div id="outline-container-fixed-it-by" class="outline-2">
+<h2 id="fixed-it-by">fixed it by</h2>
+<div class="outline-text-2" id="text-fixed-it-by">
 <p>
 removing that from custom. we were fine then.
 </p>
 </div>
 </div>
-<div id="outline-container-ID-eaacbcd9-ddd3-4d57-a7d9-bc92a425d01c" class="outline-2">
-<h2 id="ID-eaacbcd9-ddd3-4d57-a7d9-bc92a425d01c">things I did to debug</h2>
-<div class="outline-text-2" id="text-ID-eaacbcd9-ddd3-4d57-a7d9-bc92a425d01c">
+<div id="outline-container-things-i-did-to-debug" class="outline-2">
+<h2 id="things-i-did-to-debug">things I did to debug</h2>
+<div class="outline-text-2" id="text-things-i-did-to-debug">
 <p>
 <code>M-x debug-on-entry enable-theme</code>, then step through the frames until the truly inexplicable moment happened where server-mode was being set to t.
 </p>
 </div>
 </div>
-<div id="outline-container-ID-Backlinks" class="outline-3">
-<h3 id="ID-Backlinks">Backlinks</h3>
-<div class="outline-text-3" id="text-ID-Backlinks">
+<div id="outline-container-backlinks" class="outline-3">
+<h3 id="backlinks">Backlinks</h3>
+<div class="outline-text-3" id="text-backlinks">
 </div>
 <ul class="org-ul">
-<li><a href="20240822193504-emacs.html#ID-d032f894-0e73-462e-ac3d-8c9d8a4d998a">Emacs</a></li>
+<li><a href="20240822193504-emacs">Emacs</a></li>
 </ul>
 </div>
 </div>

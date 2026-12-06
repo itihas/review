@@ -198,21 +198,21 @@
 <body>
 <div id="preamble" class="status">
 <div id="org-div-home-and-up">
-<a accesskey="a" href="index.html"> Home </a> | <a accesskey="a" href="archive.html"> Archive </a>
+<a accesskey="a" href="./"> Home </a> | <a accesskey="a" href="archive"> Archive </a>
 </div>
 </div>
 <div id="content" class="content">
 <h1 class="title">deploy ente via a flake</h1>
 <div class="page-meta">
 <span class="page-stage score-seed" title="review score: 0" role="img" aria-label="seed">🌰</span>
-<span class="page-tags">tags: <span class="tag"><span class="nixos">nixos</span></span> <span class="tag"><span class="nix">nix</span></span></span>
+<span class="page-tags">tags: <a class="tag" href="tag-nixos"><span class="nixos">nixos</span></a> <a class="tag" href="tag-nix"><span class="nix">nix</span></a></span>
 </div>
 <p>
 I like ente! And I want it to live in my nixops-managed remote box without Docker. Their deployment story is simple enough that it seems worthwile to make a flake for them and try to upstream it. Here's a quick description of this little project.
 </p>
-<div id="outline-container-ID-Package the components" class="outline-2">
-<h2 id="ID-Package the components">Package the components</h2>
-<div class="outline-text-2" id="text-ID-Package the components">
+<div id="outline-container-package-the-components" class="outline-2">
+<h2 id="package-the-components">Package the components</h2>
+<div class="outline-text-2" id="text-package-the-components">
 <p>
 The ente repository has two projects in it of relevance to us:
 </p>
@@ -230,13 +230,13 @@ It mihgt be thecase that we want to package each of the ente-web compoenents sep
 </p>
 </div>
 </div>
-<div id="outline-container-ID-Write a nixos module to configure and run them" class="outline-2">
-<h2 id="ID-Write a nixos module to configure and run them">Write a nixos module to configure and run them</h2>
-<div class="outline-text-2" id="text-ID-Write a nixos module to configure and run them">
+<div id="outline-container-write-a-nixos-module-to-configure" class="outline-2">
+<h2 id="write-a-nixos-module-to-configure">Write a nixos module to configure and run them</h2>
+<div class="outline-text-2" id="text-write-a-nixos-module-to-configure">
 </div>
-<div id="outline-container-ID-Create a systemd service to run the backend" class="outline-3">
-<h3 id="ID-Create a systemd service to run the backend">Create a systemd service to run the backend</h3>
-<div class="outline-text-3" id="text-ID-Create a systemd service to run the backend">
+<div id="outline-container-create-a-systemd-service-to-run" class="outline-3">
+<h3 id="create-a-systemd-service-to-run">Create a systemd service to run the backend</h3>
+<div class="outline-text-3" id="text-create-a-systemd-service-to-run">
 <p>
 Ente-server expects, according to the doc, to be available to the frontend components at a network address, which in the local default is "<a href="http://localhost:8080">http://localhost:8080</a>". We write a systemd service to run it there.
 </p>
@@ -254,9 +254,9 @@ There's also an option to just use a <code>museum.yaml</code> file that you prov
 </p>
 </div>
 </div>
-<div id="outline-container-ID-Create an nginx configuration that serves the frontend" class="outline-3">
-<h3 id="ID-Create an nginx configuration that serves the frontend">Create an nginx configuration that serves the frontend</h3>
-<div class="outline-text-3" id="text-ID-Create an nginx configuration that serves the frontend">
+<div id="outline-container-create-an-nginx-configuration-that-serves" class="outline-3">
+<h3 id="create-an-nginx-configuration-that-serves">Create an nginx configuration that serves the frontend</h3>
+<div class="outline-text-3" id="text-create-an-nginx-configuration-that-serves">
 <p>
 This is relatively straightforward; I find their expectation of subdomains in productino a little weird, but don't deny that it must simplify their routes management significantly for each service to be able to expect that they're at root. I wish them whatever ease they can manage, beiung on next.js . My misadventures with rasendubi/braindump still have me salty around all the indirection involved in next.
 </p>
@@ -266,9 +266,9 @@ The nginx config can be enabled via a switch, and is a sufficiently canonical fo
 </p>
 </div>
 </div>
-<div id="outline-container-ID-Create the nix options that tangle into =museum.yaml=" class="outline-3">
-<h3 id="ID-Create the nix options that tangle into =museum.yaml=">Create the nix options that tangle into <code>museum.yaml</code></h3>
-<div class="outline-text-3" id="text-ID-Create the nix options that tangle into =museum.yaml=">
+<div id="outline-container-create-the-nix-options-that-tangle" class="outline-3">
+<h3 id="create-the-nix-options-that-tangle">Create the nix options that tangle into <code>museum.yaml</code></h3>
+<div class="outline-text-3" id="text-create-the-nix-options-that-tangle">
 <p>
 The defaults given in <code>config/example.yaml</code> and <code>configurations/local.yaml</code> need to be examined and populated into either the <code>museumConfig</code> local variable (these can be overriden with <code>museumExtraConfig</code>), or as options under <code>config.services.ente.museum</code>. Of particular note: external domain, db, secrets, storage bucket, smtp.
 </p>
@@ -279,12 +279,12 @@ azan-n.com wants to try doing this part, since I've convverted him to the nix li
 </div>
 </div>
 </div>
-<div id="outline-container-ID-Backlinks" class="outline-3">
-<h3 id="ID-Backlinks">Backlinks</h3>
-<div class="outline-text-3" id="text-ID-Backlinks">
+<div id="outline-container-backlinks" class="outline-3">
+<h3 id="backlinks">Backlinks</h3>
+<div class="outline-text-3" id="text-backlinks">
 </div>
 <ul class="org-ul">
-<li><a href="20251209184154-fuck_wasm_pack.html#ID-b9fc0cfa-8ec5-4b79-aba9-31234fa99af1">Fuck wasm-pack</a></li>
+<li><a href="20251209184154-fuck_wasm_pack">Fuck wasm-pack</a></li>
 </ul>
 </div>
 </div>

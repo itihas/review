@@ -230,17 +230,17 @@
 <body>
 <div id="preamble" class="status">
 <div id="org-div-home-and-up">
-<a accesskey="a" href="index.html"> Home </a> | <a accesskey="a" href="archive.html"> Archive </a>
+<a accesskey="a" href="./"> Home </a> | <a accesskey="a" href="archive"> Archive </a>
 </div>
 </div>
 <div id="content" class="content">
 <h1 class="title">Toricelli</h1>
 <div class="page-meta">
 <span class="page-stage score-evergreen" title="review score: 39" role="img" aria-label="evergreen">🌳</span>
-<span class="page-tags">tags: <span class="tag"><span class="writing">writing</span></span> <span class="tag"><span class="code">code</span></span> <span class="tag"><span class="refactoring">refactoring</span></span> <span class="tag"><span class="tool">tool</span></span> <span class="tag"><span class="project">project</span></span></span>
+<span class="page-tags">tags: <a class="tag" href="tag-writing"><span class="writing">writing</span></a> <a class="tag" href="tag-code"><span class="code">code</span></a> <a class="tag" href="tag-refactoring"><span class="refactoring">refactoring</span></a> <a class="tag" href="tag-tool"><span class="tool">tool</span></a> <a class="tag" href="tag-project"><span class="project">project</span></a></span>
 <span class="page-mtimes">updated: <time datetime="2026-11-12T16:13">2026-11-12 Thu 16:13</time>, <time datetime="2025-04-03T21:55">2025-04-03 Thu 21:55</time>, <time datetime="2025-03-24T00:57">2025-03-24 Mon 00:57</time>, <time datetime="2024-12-25T16:16">2024-12-25 Wed 16:16</time></span>
 </div>
-<div class="page-refs" id="orge3c4643">
+<div class="page-refs" id="org9824635">
 <p>
 <span class="page-refs-label">refs:</span></p>
 <ul class="org-ul">
@@ -251,9 +251,9 @@
 <p>
 A tool to turn a corpus into a feed.
 </p>
-<div id="outline-container-ID-Why toricelli?" class="outline-2">
-<h2 id="ID-Why toricelli?">Why toricelli?</h2>
-<div class="outline-text-2" id="text-ID-Why toricelli?">
+<div id="outline-container-why-toricelli" class="outline-2">
+<h2 id="why-toricelli">Why toricelli?</h2>
+<div class="outline-text-2" id="text-why-toricelli">
 <p>
 At several points in recent history, Tumblr users have felt the need to create a howto for effectively using tumblr. Universal among these guides is the recommendation to switch your feed to chronological ordering.
 Why does this work? Why does it outperform Tumblr's best guess at what users want to see? It's possible that literally random feed order would outperform the kind of responsive-but-unaligned feed ordering behaviour we've grown to expect, but Tumblr was doing monetizable demographic targeting, it would start with targeting its ads and Blazed (pay-to-promote) posts. Their contextual guessing ought entirely to be optimizing for engagement, baest as it can. The For You feels reasonably doomscroll-worthy, so why don't people keep it?
@@ -294,7 +294,7 @@ This is fine, I think; even good. An exobrain isn't meant to be a dead thing. It
 </p>
 
 <p>
-I spent some years meditating on how exobrains ought to move; my best lead for a long while felt like <a href="yow_2014_edward_kmett_stop_treading_water_learning_to_learn_yow_youtube.html#ID-f24d416c-9e45-408c-bf5d-ac1b95b13b32">kmett on learning to learn</a>, talking about how his Github projects organically arrange his work into a spaced-repetition-style recall exercise. There's something about how humans interface with each other over high-conceptual-density artifacts like Haskell code that rhymes with how I wanted the interface with my notebook to work &ndash; something like <i>loading up the context</i>.
+I spent some years meditating on how exobrains ought to move; my best lead for a long while felt like <a href="yow_2014_edward_kmett_stop_treading_water_learning_to_learn_yow_youtube">kmett on learning to learn</a>, talking about how his Github projects organically arrange his work into a spaced-repetition-style recall exercise. There's something about how humans interface with each other over high-conceptual-density artifacts like Haskell code that rhymes with how I wanted the interface with my notebook to work &ndash; something like <i>loading up the context</i>.
 </p>
 
 <p>
@@ -302,7 +302,7 @@ Spaced repetition wasn't quite right - an SRS deck grows, but doesn't really hav
 </p>
 
 <p>
-There's something disconcerting about how an uncurated SRS deck flings you from subject to subject. It feels like it burns through a line of credit that my mind is extending it. And &ndash; upon examination, that's exactly what it's doing! It's burning through my capacity and willingness to switch context, and it often isn't rewarding me with anything for doing it. An SRS card is a stack of acontextual recall tasks, and recall tasks are often enjoyable only by dint of the context they drag in with them. The hedonics of an SRS deck are off. This isn't a good <a href="20250403213714-motivation_curve.html#ID-8bdce822-287e-44a7-b45b-79ff063a7c27">motivation curve</a>.
+There's something disconcerting about how an uncurated SRS deck flings you from subject to subject. It feels like it burns through a line of credit that my mind is extending it. And &ndash; upon examination, that's exactly what it's doing! It's burning through my capacity and willingness to switch context, and it often isn't rewarding me with anything for doing it. An SRS card is a stack of acontextual recall tasks, and recall tasks are often enjoyable only by dint of the context they drag in with them. The hedonics of an SRS deck are off. This isn't a good <a href="20250403213714-motivation_curve">motivation curve</a>.
 </p>
 
 <p>
@@ -310,7 +310,7 @@ Let's try to fix it. I want <i>context</i> to my SRS deck.
 </p>
 
 <p>
-Notice that a deck is a form of <a href="programmable_attention.html#ID-4493a512-c5ca-4a27-915d-c3c4de9869f0">programmable attention</a>. In fact, it's an <i>archetypal</i> example &ndash; a feed. It augments and mediates your attention via serializing a collection of items you may care about seeing  onto your screen  via a ranking algorithm.
+Notice that a deck is a form of <a href="programmable_attention">programmable attention</a>. In fact, it's an <i>archetypal</i> example &ndash; a feed. It augments and mediates your attention via serializing a collection of items you may care about seeing  onto your screen  via a ranking algorithm.
 </p>
 
 <p>
@@ -334,9 +334,9 @@ When I look at a note again, I usually want to <i>change</i> it, <i>read</i> it,
 </p>
 </div>
 </div>
-<div id="outline-container-ID-PageRank: browsing is an open problem" class="outline-2">
-<h2 id="ID-PageRank: browsing is an open problem">PageRank: browsing is an open problem</h2>
-<div class="outline-text-2" id="text-ID-PageRank: browsing is an open problem">
+<div id="outline-container-pagerank-browsing-is-an-open-problem" class="outline-2">
+<h2 id="pagerank-browsing-is-an-open-problem">PageRank: browsing is an open problem</h2>
+<div class="outline-text-2" id="text-pagerank-browsing-is-an-open-problem">
 <p>
 SRS covers reading and changing, but not browsing. I thought I needed to do something about this, so I ran PageRank on the resulting scores.
 </p>
@@ -368,15 +368,15 @@ Therefore, what I want is for the top ten results to have at least three things 
 </p>
 </div>
 </div>
-<div id="outline-container-ID-background - SRS algorithms" class="outline-2">
-<h2 id="ID-background - SRS algorithms">background - SRS algorithms</h2>
-<div class="outline-text-2" id="text-ID-background - SRS algorithms">
+<div id="outline-container-background-srs-algorithms" class="outline-2">
+<h2 id="background-srs-algorithms">background - SRS algorithms</h2>
+<div class="outline-text-2" id="text-background-srs-algorithms">
 <p>
 Consider a value R, the probability of recall - i.e. whether you pass the test a card gives you. SRS axioms are as follows:
 </p>
 
 <ul class="org-ul">
-<li>\(R\) for a given piece of information can be modeled by a decay function over time, unless acted upon by a recall test. This decay function is called the <a href="20250211162720-forgetting_curve.html#ID-ca8e4d7d-c78f-432b-bd57-b67690d33ac0">forgetting curve</a>.</li>
+<li>\(R\) for a given piece of information can be modeled by a decay function over time, unless acted upon by a recall test. This decay function is called the <a href="20250211162720-forgetting_curve">forgetting curve</a>.</li>
 <li>If you pass a recall test at time \(t\):
 <ul class="org-ul">
 <li>\(R\) jumps to 1.</li>
@@ -436,32 +436,32 @@ They represent solution points in a parent problem of scheduling events that opt
 </p>
 </div>
 </div>
-<div id="outline-container-ID-Related:" class="outline-2">
-<h2 id="ID-Related:">Related:</h2>
-<div class="outline-text-2" id="text-ID-Related:">
+<div id="outline-container-related" class="outline-2">
+<h2 id="related">Related:</h2>
+<div class="outline-text-2" id="text-related">
 <ul class="org-ul">
-<li><a href="../20160525213000-reviewing_as_thinking_howtoremember_biz.html#ID-34e0bd60-a683-4f36-ac55-1799f57da198">Reviewing As Thinking | HowToRemember.biz</a></li>
+<li>Reviewing As Thinking | HowToRemember.biz</li>
 </ul>
 </div>
 </div>
-<div id="outline-container-ID-Backlinks" class="outline-3">
-<h3 id="ID-Backlinks">Backlinks</h3>
-<div class="outline-text-3" id="text-ID-Backlinks">
+<div id="outline-container-backlinks" class="outline-3">
+<h3 id="backlinks">Backlinks</h3>
+<div class="outline-text-3" id="text-backlinks">
 </div>
 <ul class="org-ul">
-<li><a href="20230816114251-how_does_the_notebook_work.html#ID-758a57c6-9b1a-495e-9815-15d8b84850b7">how does the notebook work?</a></li>
-<li><a href="20240815103857-blogging_project.html#ID-72179240-24a0-4241-946f-0d1e3b91d2ec">blogging project</a></li>
-<li><a href="20250923135640-ways_to_think_about_feeds.html#ID-3e2355a4-d4c1-41f5-9a43-67e3e1ee0f24">ways to think about feeds</a></li>
-<li><a href="the-virtue-of-drilling.html#ID-20fbc933-391f-41d6-93cb-991c56c1330e">The virtue of drilling</a></li>
-<li><a href="github_alraban_org_recoll_a_lightweight_emacs_org_mode_wrapper_for_the_recoll_full_text_search_engine.html#ID-4d818c12-1ade-4bc5-a2ba-0521add74de6">GitHub - alraban/org-recoll: A lightweight emacs org-mode wrapper for the recoll full-text search engine</a></li>
-<li><a href="20240908233908-api_first_or_algorithm.html#ID-504bfada-edde-4899-bdf9-d7c5dcf0f094">api first, or algorithm?</a></li>
-<li><a href="20210713120500-zettelkasten_is_about_developing_ideas_not_collecting_them.html#ID-05ad69bb-b3a2-4343-828a-068c4400f956">Zettelkasten is about developing ideas, not collecting them</a></li>
-<li><a href="20210712224100-spaced_repetition_memory_prompts_should_connect_and_relate_ideas.html#ID-21146a2b-b96b-4978-aa86-dd604f7aba36">Spaced repetition memory prompts should connect and relate ideas</a></li>
-<li><a href="../daily/2025-06-04.html#ID-3f7c6ea5-0b16-45cd-8c60-6a0c4b5fa498">2025-06-04</a></li>
-<li><a href="../daily/2025-06-04.html#ID-3f7c6ea5-0b16-45cd-8c60-6a0c4b5fa498">2025-06-04</a></li>
-<li><a href="../mats_winter_2027_application.html#ID-0dcd9fb4-b13e-4260-adfa-dfe49cc80e81">MATS Winter 2027 application</a></li>
-<li><a href="../learning_how_to_write_and_read_rust_with_an_ai_tutor_and_a_personal_project.html#ID-89b1ef1b-82b5-4e5b-b44e-ebe374a38ad5">learning how to write and read Rust with an AI tutor and a personal project</a></li>
-<li><a href="../bucket.html#ID-6f94644d-4a2f-4441-ac49-c6c263999406">Projects</a></li>
+<li><a href="20230816114251-how_does_the_notebook_work">how does the notebook work?</a></li>
+<li><a href="20240815103857-blogging_project">blogging project</a></li>
+<li><a href="20250923135640-ways_to_think_about_feeds">ways to think about feeds</a></li>
+<li><a href="the-virtue-of-drilling">The virtue of drilling</a></li>
+<li><a href="github_alraban_org_recoll_a_lightweight_emacs_org_mode_wrapper_for_the_recoll_full_text_search_engine">GitHub - alraban/org-recoll: A lightweight emacs org-mode wrapper for the recoll full-text search engine</a></li>
+<li><a href="20240908233908-api_first_or_algorithm">api first, or algorithm?</a></li>
+<li><a href="20210713120500-zettelkasten_is_about_developing_ideas_not_collecting_them">Zettelkasten is about developing ideas, not collecting them</a></li>
+<li><a href="20210712224100-spaced_repetition_memory_prompts_should_connect_and_relate_ideas">Spaced repetition memory prompts should connect and relate ideas</a></li>
+<li>2025-06-04</li>
+<li>2025-06-04</li>
+<li>MATS Winter 2027 application</li>
+<li>learning how to write and read Rust with an AI tutor and a personal project</li>
+<li>Projects</li>
 </ul>
 </div>
 </div>

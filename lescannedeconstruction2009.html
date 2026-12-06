@@ -198,7 +198,7 @@
 <body>
 <div id="preamble" class="status">
 <div id="org-div-home-and-up">
-<a accesskey="a" href="index.html"> Home </a> | <a accesskey="a" href="archive.html"> Archive </a>
+<a accesskey="a" href="./"> Home </a> | <a accesskey="a" href="archive"> Archive </a>
 </div>
 </div>
 <div id="content" class="content">
@@ -207,7 +207,7 @@
 <span class="page-stage score-seed" title="review score: 0" role="img" aria-label="seed">🌰</span>
 <span class="page-mtimes">updated: <time datetime="2024-12-25T15:54">2024-12-25 Wed 15:54</time></span>
 </div>
-<div class="page-refs" id="org0b1b901">
+<div class="page-refs" id="orgcdd1a49">
 <p>
 <span class="page-refs-label">refs:</span></p>
 <ul class="org-ul">
@@ -215,17 +215,17 @@
 </ul>
 
 </div>
-<div id="outline-container-ID-tl;dr" class="outline-2">
-<h2 id="ID-tl;dr">tl;dr</h2>
-<div class="outline-text-2" id="text-ID-tl;dr">
+<div id="outline-container-tl-dr" class="outline-2">
+<h2 id="tl-dr">tl;dr</h2>
+<div class="outline-text-2" id="text-tl-dr">
 <p>
 Equilibria for infinite games using coinduction.
 </p>
 </div>
 </div>
-<div id="outline-container-ID-notes as I read" class="outline-2">
-<h2 id="ID-notes as I read">notes as I read</h2>
-<div class="outline-text-2" id="text-ID-notes as I read">
+<div id="outline-container-notes-as-i-read" class="outline-2">
+<h2 id="notes-as-i-read">notes as I read</h2>
+<div class="outline-text-2" id="text-notes-as-i-read">
 <ul class="org-ul">
 <li>what is the Weierstrass function?</li>
 </ul>
@@ -241,16 +241,16 @@ He's representing strategies as the whole game plus "which way to go from here?"
 </p>
 </div>
 </div>
-<div id="outline-container-ID-summary" class="outline-2">
-<h2 id="ID-summary">summary</h2>
-<div class="outline-text-2" id="text-ID-summary">
+<div id="outline-container-summary" class="outline-2">
+<h2 id="summary">summary</h2>
+<div class="outline-text-2" id="text-summary">
 <p>
 Coinductive definitions (for extensional games):
 </p>
 
 <p>
 Game := Payoff | Agent Game Game
-Strategy := Payoff | Left <a id="org22b93ef"></a> | Right <a id="orgd971621"></a>
+Strategy := Payoff | Left <a id="org8cc5184"></a> | Right <a id="org52ff685"></a>
 </p>
 
 
@@ -273,11 +273,11 @@ s2u  s:Strategy a:Agent u:Utility : Pred := cases s of
 </tr>
 
 <tr>
-<td class="org-left">Left : s2u sl a u =&gt; s2u <a id="org53bee3e"></a> u</td>
+<td class="org-left">Left : s2u sl a u =&gt; s2u <a id="org2196083"></a> u</td>
 </tr>
 
 <tr>
-<td class="org-left">Right : s2u sr a u =&gt; s2u <a id="org6c130e0"></a> u</td>
+<td class="org-left">Right : s2u sr a u =&gt; s2u <a id="org0cdc348"></a> u</td>
 </tr>
 </tbody>
 </table>
@@ -302,11 +302,11 @@ lleaf s: Strategy := cases s of
 </tr>
 
 <tr>
-<td class="org-left">Left  : lleaf sl =&gt; lleaf <a id="org6f7fdac"></a></td>
+<td class="org-left">Left  : lleaf sl =&gt; lleaf <a id="org7f47940"></a></td>
 </tr>
 
 <tr>
-<td class="org-left">Right  : lleaf sr =&gt; lleaf <a id="org4d13978"></a></td>
+<td class="org-left">Right  : lleaf sr =&gt; lleaf <a id="org9044a58"></a></td>
 </tr>
 </tbody>
 </table>
@@ -326,7 +326,7 @@ alleaf s: Strategy := cases s of
 </tr>
 
 <tr>
-<td class="org-left"><a id="orga175ac9"></a> : lleaf <a id="org140b0f4"></a> and alleaf sl and alleaf sr</td>
+<td class="org-left"><a id="orgcaaeb53"></a> : lleaf <a id="org2ba6921"></a> and alleaf sl and alleaf sr</td>
 </tr>
 </tbody>
 </table>
@@ -398,12 +398,12 @@ SGPE :=
 </table>
 </div>
 </div>
-<div id="outline-container-ID-Backlinks" class="outline-3">
-<h3 id="ID-Backlinks">Backlinks</h3>
-<div class="outline-text-3" id="text-ID-Backlinks">
+<div id="outline-container-backlinks" class="outline-3">
+<h3 id="backlinks">Backlinks</h3>
+<div class="outline-text-3" id="text-backlinks">
 </div>
 <ul class="org-ul">
-<li><a href="20170123112300-infinite_chess_joel_david_hamkins.html#ID-249ce708-c67a-40e4-b32a-e938d960af3f">infinite chess | Joel David Hamkins</a></li>
+<li><a href="20170123112300-infinite_chess_joel_david_hamkins">infinite chess | Joel David Hamkins</a></li>
 </ul>
 </div>
 </div>

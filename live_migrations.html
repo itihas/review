@@ -198,14 +198,14 @@
 <body>
 <div id="preamble" class="status">
 <div id="org-div-home-and-up">
-<a accesskey="a" href="index.html"> Home </a> | <a accesskey="a" href="archive.html"> Archive </a>
+<a accesskey="a" href="./"> Home </a> | <a accesskey="a" href="archive"> Archive </a>
 </div>
 </div>
 <div id="content" class="content">
 <h1 class="title">live migrations</h1>
 <div class="page-meta">
 <span class="page-stage score-seedling" title="review score: 3" role="img" aria-label="seedling">🌱</span>
-<span class="page-tags">tags: <span class="tag"><span class="inkhaven">inkhaven</span></span> <span class="tag"><span class="sre">sre</span></span></span>
+<span class="page-tags">tags: <a class="tag" href="tag-inkhaven"><span class="inkhaven">inkhaven</span></a> <a class="tag" href="tag-sre"><span class="sre">sre</span></a></span>
 <span class="page-mtimes">updated: <time datetime="2026-11-20T19:15">2026-11-20 Fri 19:15</time>, <time datetime="2026-11-20T18:21">2026-11-20 Fri 18:21</time></span>
 </div>
 <p>
@@ -267,9 +267,9 @@ You just need to figure out <i>which two things</i> you want to pick <i>for each
 <p>
 (Beware, however, <em>The Danger</em>: more steps means more places things can go wrong.)
 </p>
-<div id="outline-container-ID-First, an audit:" class="outline-2">
-<h2 id="ID-First, an audit:">First, an audit:</h2>
-<div class="outline-text-2" id="text-ID-First, an audit:">
+<div id="outline-container-first-an-audit" class="outline-2">
+<h2 id="first-an-audit">First, an audit:</h2>
+<div class="outline-text-2" id="text-first-an-audit">
 <p>
 Consider our service: a social media app for birdwatchers to log sightings of birds, tagged with a GPS location and short messages. These "tweets", if you will, are sent out to other birdwatchers in your area, so they can keep an eye out for the same species &ndash; or perhaps the same specimen! &ndash; of bird.
 </p>
@@ -298,9 +298,9 @@ This is not quite what you need to know. Here's what <i>you</i> care about:
 So. Armed with the variously well-grounded map your liaison/leadership has given you, you embark upon your forensic expedition.
 </p>
 </div>
-<div id="outline-container-ID-Get to know your services" class="outline-3">
-<h3 id="ID-Get to know your services">Get to know your services</h3>
-<div class="outline-text-3" id="text-ID-Get to know your services">
+<div id="outline-container-get-to-know-your-services" class="outline-3">
+<h3 id="get-to-know-your-services">Get to know your services</h3>
+<div class="outline-text-3" id="text-get-to-know-your-services">
 <ul class="org-ul">
 <li><b>API</b> serves the API request made by the app and the website. Straightforward, cleanly. Deployed as a Docker container.</li>
 <li><b>Frontend</b> is the website. You get a Github repo when they tell you about this, as is only right. It's served by the load balancer straightforwardly, but you have a tiny little service that tracks user sessions. It's mostly redundant with the app code, really. Probably entirely redundant. Should have been deleted eight months ago, but there was this whole feature push, and then lots happened. Anyway, they're working on it.</li>
@@ -343,9 +343,9 @@ You know you don't understand everything you need to to guarantee that you will 
 </p>
 </div>
 </div>
-<div id="outline-container-ID-What are your SLOs?" class="outline-3">
-<h3 id="ID-What are your SLOs?">What are your SLOs?</h3>
-<div class="outline-text-3" id="text-ID-What are your SLOs?">
+<div id="outline-container-what-are-your-slos" class="outline-3">
+<h3 id="what-are-your-slos">What are your SLOs?</h3>
+<div class="outline-text-3" id="text-what-are-your-slos">
 <p>
 In other words, <em>what will get them mad at me?</em>
 </p>
@@ -388,11 +388,11 @@ So you ask:
 </p>
 </div>
 </div>
-<div id="outline-container-ID-What's your current CAP compromise?" class="outline-3">
-<h3 id="ID-What's your current CAP compromise?">What's your current CAP compromise?</h3>
-<div class="outline-text-3" id="text-ID-What's your current CAP compromise?">
+<div id="outline-container-what-s-your-current-cap-compromise" class="outline-3">
+<h3 id="what-s-your-current-cap-compromise">What's your current CAP compromise?</h3>
+<div class="outline-text-3" id="text-what-s-your-current-cap-compromise">
 <p>
-The <a href="20250126210201-cap_theorem.html#ID-23e10c0c-33a4-49c9-9518-e3de14702a30">CAP theorem</a> is a magnificent little parable about the constraints networked phenomena operate under. Briefly, it says, if you're splitting work among a collection of machines, you get to pick any two of:
+The <a href="20250126210201-cap_theorem">CAP theorem</a> is a magnificent little parable about the constraints networked phenomena operate under. Briefly, it says, if you're splitting work among a collection of machines, you get to pick any two of:
 </p>
 <ul class="org-ul">
 <li>collection of machine that always agree</li>
@@ -417,9 +417,9 @@ Okay. With this, you feel like you have a handle on where you're at.
 </p>
 </div>
 </div>
-<div id="outline-container-ID-Where are we going?" class="outline-3">
-<h3 id="ID-Where are we going?">Where are we going?</h3>
-<div class="outline-text-3" id="text-ID-Where are we going?">
+<div id="outline-container-where-are-we-going" class="outline-3">
+<h3 id="where-are-we-going">Where are we going?</h3>
+<div class="outline-text-3" id="text-where-are-we-going">
 <p>
 Let's say our birdwatching company wants to become GDPR compliant, and is trying to move its center-servers to Europe. That's it, that's the whole thing. (And thank goodness, too, because we've got enough going on just trying to get this all done at all.)
 </p>
@@ -442,9 +442,9 @@ Did I mention we also use Redis for our Bull queues? Yeah, Batch talks to it for
 </div>
 </div>
 </div>
-<div id="outline-container-ID-The Gantt chart" class="outline-2">
-<h2 id="ID-The Gantt chart">The Gantt chart</h2>
-<div class="outline-text-2" id="text-ID-The Gantt chart">
+<div id="outline-container-the-gantt-chart" class="outline-2">
+<h2 id="the-gantt-chart">The Gantt chart</h2>
+<div class="outline-text-2" id="text-the-gantt-chart">
 <p>
 Here's the secret to how this all works:
 </p>
@@ -457,9 +457,9 @@ Write a dependency tree. then take it up in your hands; and peel it open like an
 Lo: you have a Gantt chart.
 </p>
 </div>
-<div id="outline-container-ID-Okay, here's what I mean:" class="outline-3">
-<h3 id="ID-Okay, here's what I mean:">Okay, here's what I mean:</h3>
-<div class="outline-text-3" id="text-ID-Okay, here's what I mean:">
+<div id="outline-container-okay-here-s-what-i-mean" class="outline-3">
+<h3 id="okay-here-s-what-i-mean">Okay, here's what I mean:</h3>
+<div class="outline-text-3" id="text-okay-here-s-what-i-mean">
 <p>
 Every step of this cutover is a source-target pair &ndash; i.e. the though you're moving, and where it's moving to. A start state, and end state. Each of these pairs makes a change window. Your job is to figure out the order these timestamps go in, and to do that, you've got to figure out how these change windows relate to each other. To do that, you need three pieces of information:
 </p>
@@ -505,9 +505,9 @@ You shall communicate this to your supervisors/clients/worried onlookers. You sh
 </ul>
 </div>
 </div>
-<div id="outline-container-ID-So what does this look like for ornithologyApp?" class="outline-3">
-<h3 id="ID-So what does this look like for ornithologyApp?">So what does this look like for ornithologyApp?</h3>
-<div class="outline-text-3" id="text-ID-So what does this look like for ornithologyApp?">
+<div id="outline-container-so-what-does-this-look-like" class="outline-3">
+<h3 id="so-what-does-this-look-like">So what does this look like for ornithologyApp?</h3>
+<div class="outline-text-3" id="text-so-what-does-this-look-like">
 <p>
 <b>TO BE WRITTEN WHENEVER I NEXT FEEL LIKE RANTING ABOUT NEWLY OBSOLETE SKILLS</b>
 <img src="https://i.kym-cdn.com/photos/images/newsfeed/001/044/247/297.png" alt="297.png" />
@@ -515,12 +515,12 @@ You shall communicate this to your supervisors/clients/worried onlookers. You sh
 </div>
 </div>
 </div>
-<div id="outline-container-ID-Backlinks" class="outline-3">
-<h3 id="ID-Backlinks">Backlinks</h3>
-<div class="outline-text-3" id="text-ID-Backlinks">
+<div id="outline-container-backlinks" class="outline-3">
+<h3 id="backlinks">Backlinks</h3>
+<div class="outline-text-3" id="text-backlinks">
 </div>
 <ul class="org-ul">
-<li><a href="six_ways_to_bake_a_cake_or_how_to_explain.html#ID-1498e2bf-49e2-475d-bd75-46078a68e4af">how to explain: an explainer</a></li>
+<li><a href="six_ways_to_bake_a_cake_or_how_to_explain">how to explain: an explainer</a></li>
 </ul>
 </div>
 <div id="footnotes">
