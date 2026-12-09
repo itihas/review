@@ -1,0 +1,624 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>on a dark stormy night, a small child comes to harm</title>
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-c:before { content: 'C'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="static/styles/org.css"/>
+<link rel="icon" type="image/x-icon" href="/static/images/favicon.svg">
+</head>
+<body>
+<div id="preamble" class="status">
+<div id="org-div-home-and-up">
+<a accesskey="a" href="./"> Home </a> | <a accesskey="a" href="archive"> Archive </a>
+</div>
+</div>
+<div id="content" class="content">
+<h1 class="title">on a dark stormy night, a small child comes to harm</h1>
+<div class="page-meta">
+<span class="page-stage score-seed" title="review score: 0" role="img" aria-label="seed">🌰</span>
+<span class="page-tags">tags: <a class="tag" href="tag-inkhaven"><span class="inkhaven">inkhaven</span></a></span>
+</div>
+<p>
+There is only one person in the world who cares about her and wants to know what happened, and why, and who is at fault, if anybody.
+</p>
+
+<p>
+Who is she?<sup><a id="fnr.1" class="footref" href="#fn.1" role="doc-backlink">1</a></sup>
+</p>
+<div id="outline-container-k" class="outline-2">
+<h2 id="k">K</h2>
+<div class="outline-text-2" id="text-k">
+<p>
+So is this an accusation or a check-in of some kind? Did I not seem okay?
+</p>
+
+<p>
+<i>It's an improv game.</i>
+</p>
+
+<p>
+Oh, okay.
+</p>
+
+<p>
+<i>So who is she?</i>
+</p>
+
+<p>
+Hmm. Like, a magical girl of some kind, like sitting in a corner, her face changing, demons going over her face.
+</p>
+
+
+<p>
+And the other person is, like, an adult, the only one who's not afraid of going up to her. So she sits in front of the face, and watches it change, watches the demons come and go, and she's scared, but she stays.
+</p>
+
+<p>
+<i>Is there some kind of reward?</i>
+</p>
+
+<p>
+Huh. Interesting. I guess there has to be a reward, right? It would be fucked up if there maybe wasn't. Like, if the girl was a demon, or something, and the moral would be not to go up to the demon-looking thing in the corner even if it looks like a small child.
+</p>
+
+<p>
+(thinks for a moment)
+</p>
+
+<p>
+But no. I think what happens is that the adult takes care of the girl. Maybe the girl's an orphan, and gets adopted, and they live together.
+</p>
+
+<p>
+<i>So the girl gets care, and the adult gets&hellip;mere presence?</i>
+</p>
+
+<p>
+Yeah. The adult gets to have that relationship. Care for its own sake.
+</p>
+</div>
+</div>
+<div id="outline-container-d" class="outline-2">
+<h2 id="d">D</h2>
+<div class="outline-text-2" id="text-d">
+<p>
+I would assume it's you, no?
+</p>
+
+<p>
+<i>&hellip;</i>
+</p>
+
+<p>
+Is there a right answer?
+</p>
+
+<p>
+<i>no.</i>
+</p>
+
+<p>
+Is this a story, or&hellip;what is this?
+</p>
+
+<p>
+<i>Think of it as an improv game.</i>
+</p>
+
+
+<p>
+Okay.
+</p>
+
+<p>
+I would say, it's a shadow; and the person is the person casting it.
+</p>
+
+<p>
+<i>ah, the only person who can always see it there.</i>
+</p>
+
+<p>
+Yes. It's the giving it an identity, making it aware of its own ending.
+</p>
+
+<p>
+<i>So who's to blame?</i>
+</p>
+
+<p>
+&hellip;it feels to harsh to say the light? The light isn't to blame.
+</p>
+
+<p>
+But the person is, perhaps, for not letting the shadow be what it is &ndash; permanent &ndash; or impermanent. Whichever it is.
+</p>
+
+<p>
+<i>So then what happens?</i>
+</p>
+
+<p>
+They find themselves in the attic, and we wonder whose fault it is if a switch is thrown. The only escape from the conundrum is after all in the light.
+</p>
+
+<p>
+<i>Does the existing harm the shadow, or the ending?</i>
+</p>
+
+<p>
+Making it aware that it is <i>something</i>, that can end, is the harm.
+</p>
+</div>
+</div>
+<div id="outline-container-e" class="outline-2">
+<h2 id="e">E</h2>
+<div class="outline-text-2" id="text-e">
+<p>
+She's her child's mother's favorite teacher.
+This is Harry Potter, I'm sorry&ndash;
+</p>
+
+<p>
+<i>So how do they meet?</i>
+</p>
+
+<p>
+So they meet, the mother and the teacher, in a classroom, the teacher is a sub. She's subbing because she's tried and desperate and just needs to make rent, and these kids, they're so unruly, and they dismiss the teacher, make her life hard. But the mother, I picture her as a teenager here, sixteen or seventeen, and the teacher's twenty-two, twenty-three, and she's not also well liked by the students, her peers. So she tries to help out, to make a connection, and they become friends of a sort. And this is the nadir of the teacher's life, things start going up after that, so she never forgets the kindness that this student showed her.
+But the student, <i>her</i> life gets worse and worse. She falls in with some bad people, criminal elements, maybe a cult-y flavor there, and meets the dad, who's powerful in a way that is unsavory, but attractive if your are unscrupulous about your attraction. And she earns the ire of the people around her, and eventually she dies.
+</p>
+
+<p>
+<i>So how does the child come to harm?</i>
+</p>
+
+<p>
+People who are looking to go after this man, who don't care about her mother, or anything to do with her, or who she is, or what her life story is, but who <i>do</i> care that this man exists, and that he has a <i>child</i> in this world; they think that that is something that cannot be allowed to happen.
+</p>
+
+<p>
+<i>And how does the teacher learn about it?</i>
+</p>
+
+<p>
+Maybe it comes over the radio or maybe it's more like through old friends; like, think of the world's most awkward cafe date, "oh, how's so-and-so?" "Oh, it's so tragic, yeah, she had such a hard time of it in the end, and her kid's in foster care&hellip;" "Wait, <i>what</i>?" 
+</p>
+
+<p>
+And maybe she has some connection to this underworld, too, nothing you'd ever mention in your professional life, but maybe she's been involved with them before, or has family, or has had encounters&hellip;.
+</p>
+
+<p>
+And so she goes, oh my god, i have to do something about this, I can't let this situation stand the way it is, and nobody else seems to care; like, they've resigned themselves to this child's fate, like, it's just something that happens, nothing to do with them, that sort of thing, but she can't let it pass like that, because this child's mother maybe saved her life at one point.
+</p>
+
+<p>
+Is that all you need?
+</p>
+</div>
+</div>
+<div id="outline-container-q" class="outline-2">
+<h2 id="q">Q</h2>
+<div class="outline-text-2" id="text-q">
+<p>
+So I don't know if this is an answer, but this makes me think of awhile back when I read a riff on the <i>Omelas</i> story, told from the perspective of the mother. She was trying to rescue the kind, or something, i don't know. I didn't really like it; the thing about the <i>Omelas</i> story is that everyone collapses it into something worse.
+</p>
+
+<p>
+Even more of a tangent, I think? But there was this NK Jemisin story that was, like, a very Tumblr-esque take on the various perspectives; I <i>hated</i> that one, I think it's some of my least favorite of her work. I don't know.
+</p>
+
+<p>
+The thing about the <i>Omelas</i> story is that it's sparse, it doesn't tell you what it's about so clearly. You can keep coming back to it. That's a rare quality in a short story.
+</p>
+
+<p>
+Like, the traditional reading of it, I think, is that at first it describes a utopia, right? A place where everything is good and beautiful. And then the Narrator says, <i>but you're not satisfied with that, are you?</i> and then says, <i>so what if there was this kid, and the kid had to suffer to make all of this possible?</i> and I think the traditional reading is that a reader won't accept that something is just good and true, they have to have something be wrong before they're satisfied.
+</p>
+
+<p>
+But to me, I sort of <i>do</i> believe that, that the scales <i>do</i> always sort of balance out, that in order for everything in our lives here to be good, someone <i>does</i> have to suffer. So how I read it, which is I think maybe the other traditional reading, is that <i>yes</i>, the kid <i>does</i> have to exist, <i>does</i> have to suffer; that the kid is a symbol for the people and kids in sweatshops or whatever that make it so that we can have a good life.
+</p>
+
+<p>
+<i>So in the second reading, the Narrator says, you can't expect that things are good, and it's reframed under this assumption, because you're</i> right / not to accept a utopian story./
+</p>
+
+<p>
+Yeah, not even that far. There's something about how the Narrator speaks to you in here. The Jemisin story's Narrator is so sanctimonious, it's clear they're <i>scolding</i> you. The original story's Narrator isn't against you.
+</p>
+
+<p>
+Here's another thing: the story isn't titled <i>Omelas</i>, it's titled <i>The Ones Who Walk Away From Omelas</i>. And at the end, it talks about these people, the people who walk away. It's so strange to think of how you might even try to live like that.
+</p>
+
+<p>
+<i>So is that what "caring for the kid" is? Walking away?</i>
+</p>
+
+<p>
+Have you watched <i>The Good Place</i>? Are you okay with spoilers? So in <i>The Good Place</i>, they discover that like 95% of people have been getting sent to Hell for ages, because even their small actions had all these effects and consequences far outside of what they could even track. It's such a crazy idea, isn't it? Especially for a network TV show to handle; the idea that karma has all these butterfly effects now, so that you can't even track whether the small actions you take that seem neutral end up bad because you're contributing to capitalism or whatever.
+</p>
+
+<p>
+And I think there's a really unhealthy, grippy way to orient to that sense, the sense that your moral impact is out of your control. Like, I see that a lot, people like "oh, I couldn't imagine having a carbon footprint, I couldn't imagine having kids." And I think it's just straightforwardly wrong. It's a grippy sort of way to orient to the thing.
+</p>
+
+<p>
+<i>Like, I need this to hold still and make sense, so I'll hold it</i> as tight as possible, <i>and maybe that will help.</i>
+</p>
+
+<p>
+Yeah, like that. That's how you enter the Hell Realm; this sense that you <i>can't let go</i> of the thing, like you're obliged to keep holding it in order to prove you care.
+</p>
+
+<p>
+<i>So the Omelas story is like a crossroads.</i>
+</p>
+
+<p>
+What do you mean?
+</p>
+
+<p>
+<i>Like, you come to it, and you go from there how you resolve it. You can choose to go to Hell, or to one of these sanctimonious resolutions, or any resolution that can keep you safe from having to think about it any more. Or you can come back, many times if you need to, without needing to stay there forever.</i>
+</p>
+
+
+<p>
+Yeah. You go, and you come back.
+</p>
+</div>
+</div>
+<div id="outline-container-s" class="outline-2">
+<h2 id="s">S</h2>
+<div class="outline-text-2" id="text-s">
+<p>
+Let's say she's you.
+</p>
+
+<p>
+<i>Okay.</i>
+</p>
+
+<p>
+Which she?
+</p>
+
+<p>
+<i>I don't know, which?</i>
+</p>
+
+<p>
+Yeah, I was trying to work out whether there was a clear referent there, or if it was a grammatical error of some sort.
+</p>
+
+<p>
+So is this a riddle with answers?
+</p>
+
+<p>
+<i>Hmm. It's not a riddle.</i>
+</p>
+
+<p>
+But it does have answers.
+</p>
+
+<p>
+<i>I guess it does?</i>
+</p>
+
+<p>
+Give me something more to go on.
+</p>
+
+<p>
+<i>What more do you need?</i>
+</p>
+
+<p>
+I don't know! What is this?
+</p>
+
+<p>
+<i>Do you want, like, a frame?</i>
+</p>
+
+<p>
+Yes!
+</p>
+
+<p>
+<i>Okay, think of it as an improv game.</i>
+</p>
+
+<p>
+Oh, God, you would do this, wouldn't you.
+</p>
+
+<p>
+<i>Okay, soo&hellip;</i>
+</p>
+
+<p>
+Okay, so she's both. And she's a tree. And it's the noticing that's hurt her.
+</p>
+
+<p>
+<i>Okay, so she's both the tree, and the one who noticed, and the noticing hurt them both?</i>
+</p>
+
+<p>
+Yes.
+</p>
+
+<p>
+Now what?
+</p>
+
+<p>
+<i>I don't know. Hmm. Where do we go from here?</i>
+</p>
+
+<p>
+What are you doing? What is this for?
+</p>
+
+<p>
+<i>I'm torn between explaining any more so you go somewhere from here, and watching you flounder.</i>
+</p>
+
+<p>
+How on brand for you.
+</p>
+
+<p>
+<i>Okay. Who's to blame?</i>
+</p>
+
+<p>
+I am, and I'm also the tree.
+</p>
+
+<p>
+God, I feel like I'm in a dream. What a psychedelic day it's been. How dare you do this to me. I do this to other people, you understand, and I don't appreciate it going this other way.
+</p>
+
+<p>
+Are you casting a spell on me?
+</p>
+
+<p>
+Is this some kind of manipulation? No, that doesn't <i>track</i>, that doesn't seem right for you&hellip;
+</p>
+
+<p>
+No, really, what is this? What are you doing here?
+</p>
+
+<p>
+<i>Listening to you, and having fun. Would you like to tap out? Would you like some more time?</i>
+</p>
+
+
+<p>
+I'd like to tap out please.
+I might get back to you about it later. No promises.
+</p>
+</div>
+</div>
+<div id="outline-container-backlinks" class="outline-3">
+<h3 id="backlinks">Backlinks</h3>
+<div class="outline-text-3" id="text-backlinks">
+</div>
+<ul class="org-ul">
+<li><a href="index">Review</a></li>
+</ul>
+</div>
+<div id="footnotes">
+<h2 class="footnotes">Footnotes: </h2>
+<div id="text-footnotes">
+
+<div class="footdef"><sup><a id="fn.1" class="footnum" href="#fnr.1" role="doc-backlink">1</a></sup> <div class="footpara" role="doc-footnote"><p class="footpara">
+real interviews, transcribed from memory
+</p></div></div>
+
+
+</div>
+</div></div>
+<div id="postamble" class="status">
+<script data-goatcounter="https://itihas.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</div>
+</body>
+</html>
