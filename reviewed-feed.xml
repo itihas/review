@@ -14,9 +14,9 @@
   <link>https://itihas.review</link>
   <description><![CDATA[]]></description>
   <language>en</language>
-  <pubDate>Fri, 11 Dec 2026 05:21:44 +0000</pubDate>
-  <lastBuildDate>Fri, 11 Dec 2026 05:21:44 +0000</lastBuildDate>
-  <generator>Emacs 31.1 Org-mode 9.8.10</generator>
+  <pubDate>Mon, 21 Dec 2026 04:06:14 +0000</pubDate>
+  <lastBuildDate>Mon, 21 Dec 2026 04:06:14 +0000</lastBuildDate>
+  <generator>Emacs 31.2 Org-mode 9.8.13</generator>
   <webMaster>nixbld@localhost (itihas)</webMaster>
   <image>
     <url>https://itihas.review/images/home.jpg</url>
@@ -25,11 +25,20 @@
   </image>
 
   <item>
+    <title>good lyrics</title>
+    <link>https://itihas.review/lyrics.html</link>
+    <author>nixbld@localhost (itihas)</author>
+    <guid isPermaLink="false">https://itihas.review/lyrics.html</guid>
+    <pubDate>Sat, 19 Dec 2026 09:18:00 +0000</pubDate>
+
+    <description><![CDATA[]]></description>
+  </item>
+  <item>
     <title>antahpuram</title>
     <link>https://itihas.review/antahpuram.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/antahpuram.html</guid>
-    <pubDate>Thu, 10 Dec 2026 21:08:00 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 10:39:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -47,7 +56,7 @@
     <link>https://itihas.review/on_a_dark_stormy_night_a_small_child_comes_to_harm.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/on_a_dark_stormy_night_a_small_child_comes_to_harm.html</guid>
-    <pubDate>Tue, 08 Dec 2026 22:27:00 +0000</pubDate>
+    <pubDate>Wed, 09 Dec 2026 11:57:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -65,7 +74,7 @@
     <link>https://itihas.review/box_and_diamond.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/box_and_diamond.html</guid>
-    <pubDate>Sun, 06 Dec 2026 21:36:00 +0000</pubDate>
+    <pubDate>Mon, 07 Dec 2026 11:06:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -74,7 +83,16 @@
     <link>https://itihas.review/locale.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/locale.html</guid>
-    <pubDate>Sat, 05 Dec 2026 23:14:00 +0000</pubDate>
+    <pubDate>Sun, 06 Dec 2026 12:44:00 +0000</pubDate>
+
+    <description><![CDATA[]]></description>
+  </item>
+  <item>
+    <title>An opinionated guide to napping on purpose, and other sleephacking tips and tricks</title>
+    <link>https://itihas.review/an_opinionated_guide_to_napping_on_purpose_and_other_sleephacking_tips_and_tricks.html</link>
+    <author>nixbld@localhost (itihas)</author>
+    <guid isPermaLink="false">https://itihas.review/an_opinionated_guide_to_napping_on_purpose_and_other_sleephacking_tips_and_tricks.html</guid>
+    <pubDate>Sun, 06 Dec 2026 10:08:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -84,15 +102,6 @@
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/braitenberg_vehicles.html</guid>
     <pubDate>Sat, 05 Dec 2026 22:42:00 +0000</pubDate>
-
-    <description><![CDATA[]]></description>
-  </item>
-  <item>
-    <title>An opinionated guide to napping on purpose, and other sleephacking tips and tricks</title>
-    <link>https://itihas.review/an_opinionated_guide_to_napping_on_purpose_and_other_sleephacking_tips_and_tricks.html</link>
-    <author>nixbld@localhost (itihas)</author>
-    <guid isPermaLink="false">https://itihas.review/an_opinionated_guide_to_napping_on_purpose_and_other_sleephacking_tips_and_tricks.html</guid>
-    <pubDate>Sat, 05 Dec 2026 20:38:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -128,7 +137,7 @@
     <link>https://itihas.review/method_acting.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/method_acting.html</guid>
-    <pubDate>Thu, 03 Dec 2026 17:48:00 +0000</pubDate>
+    <pubDate>Fri, 04 Dec 2026 07:18:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -164,7 +173,7 @@
     <link>https://itihas.review/20261128201923-ahn_pan_seok.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/20261128201923-ahn_pan_seok.html</guid>
-    <pubDate>Sun, 29 Nov 2026 05:20:00 +0000</pubDate>
+    <pubDate>Sun, 29 Nov 2026 18:50:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -173,7 +182,7 @@
     <link>https://itihas.review/404.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/404.html</guid>
-    <pubDate>Sun, 29 Nov 2026 04:37:00 +0000</pubDate>
+    <pubDate>Sun, 29 Nov 2026 18:07:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -182,7 +191,7 @@
     <link>https://itihas.review/mezzaluna.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/mezzaluna.html</guid>
-    <pubDate>Sun, 29 Nov 2026 04:33:00 +0000</pubDate>
+    <pubDate>Sun, 29 Nov 2026 18:03:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -214,6 +223,24 @@
     <description><![CDATA[]]></description>
   </item>
   <item>
+    <title>proof identity</title>
+    <link>https://itihas.review/proof_identity.html</link>
+    <author>nixbld@localhost (itihas)</author>
+    <guid isPermaLink="false">https://itihas.review/proof_identity.html</guid>
+    <pubDate>Wed, 25 Nov 2026 04:12:00 +0000</pubDate>
+
+    <description><![CDATA[]]></description>
+  </item>
+  <item>
+    <title>chosen</title>
+    <link>https://itihas.review/chosen.html</link>
+    <author>nixbld@localhost (itihas)</author>
+    <guid isPermaLink="false">https://itihas.review/chosen.html</guid>
+    <pubDate>Wed, 25 Nov 2026 03:04:00 +0000</pubDate>
+
+    <description><![CDATA[]]></description>
+  </item>
+  <item>
     <title>cycloids</title>
     <link>https://itihas.review/cycloids.html</link>
     <author>nixbld@localhost (itihas)</author>
@@ -223,29 +250,11 @@
     <description><![CDATA[]]></description>
   </item>
   <item>
-    <title>proof identity</title>
-    <link>https://itihas.review/proof_identity.html</link>
-    <author>nixbld@localhost (itihas)</author>
-    <guid isPermaLink="false">https://itihas.review/proof_identity.html</guid>
-    <pubDate>Tue, 24 Nov 2026 14:42:00 +0000</pubDate>
-
-    <description><![CDATA[]]></description>
-  </item>
-  <item>
-    <title>chosen</title>
-    <link>https://itihas.review/chosen.html</link>
-    <author>nixbld@localhost (itihas)</author>
-    <guid isPermaLink="false">https://itihas.review/chosen.html</guid>
-    <pubDate>Tue, 24 Nov 2026 13:34:00 +0000</pubDate>
-
-    <description><![CDATA[]]></description>
-  </item>
-  <item>
     <title>ayanami rei</title>
     <link>https://itihas.review/ayanami_rei.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/ayanami_rei.html</guid>
-    <pubDate>Mon, 23 Nov 2026 23:42:00 +0000</pubDate>
+    <pubDate>Tue, 24 Nov 2026 13:12:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -281,7 +290,7 @@
     <link>https://itihas.review/soupsperiment.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/soupsperiment.html</guid>
-    <pubDate>Wed, 18 Nov 2026 23:48:00 +0000</pubDate>
+    <pubDate>Thu, 19 Nov 2026 13:18:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -299,7 +308,7 @@
     <link>https://itihas.review/20260208165301-autobiographical_review.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/20260208165301-autobiographical_review.html</guid>
-    <pubDate>Sun, 15 Nov 2026 17:21:00 +0000</pubDate>
+    <pubDate>Mon, 16 Nov 2026 06:51:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -344,7 +353,7 @@
     <link>https://itihas.review/20251031153441-garden_artifacts_change_stream_artifacts_rot.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/20251031153441-garden_artifacts_change_stream_artifacts_rot.html</guid>
-    <pubDate>Thu, 12 Nov 2026 16:18:00 +0000</pubDate>
+    <pubDate>Fri, 13 Nov 2026 05:48:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -353,7 +362,7 @@
     <link>https://itihas.review/20251031153441-you_can_write_nonlinearly.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/20251031153441-you_can_write_nonlinearly.html</guid>
-    <pubDate>Thu, 12 Nov 2026 16:15:00 +0000</pubDate>
+    <pubDate>Fri, 13 Nov 2026 05:45:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -362,7 +371,7 @@
     <link>https://itihas.review/20251031153441-writing_linked_hyperlinked_text_is_different_than_writing_standalone_pieces.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/20251031153441-writing_linked_hyperlinked_text_is_different_than_writing_standalone_pieces.html</guid>
-    <pubDate>Thu, 12 Nov 2026 16:15:00 +0000</pubDate>
+    <pubDate>Fri, 13 Nov 2026 05:45:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -425,7 +434,7 @@
     <link>https://itihas.review/20250907104459-metro_loomin.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/20250907104459-metro_loomin.html</guid>
-    <pubDate>Wed, 04 Nov 2026 12:58:00 +0000</pubDate>
+    <pubDate>Thu, 05 Nov 2026 02:28:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -434,7 +443,7 @@
     <link>https://itihas.review/20250719122447-sre-is-like-stage-production.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/20250719122447-sre-is-like-stage-production.html</guid>
-    <pubDate>Wed, 04 Nov 2026 12:05:00 +0000</pubDate>
+    <pubDate>Thu, 05 Nov 2026 01:35:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -497,7 +506,7 @@
     <link>https://itihas.review/rational_synthesis_and_the_suspect_game.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/rational_synthesis_and_the_suspect_game.html</guid>
-    <pubDate>Fri, 02 Oct 2026 04:28:00 +0000</pubDate>
+    <pubDate>Fri, 02 Oct 2026 16:58:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -506,7 +515,7 @@
     <link>https://itihas.review/37_view_update_problem_relational_model.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/37_view_update_problem_relational_model.html</guid>
-    <pubDate>Thu, 01 Oct 2026 00:39:00 +0000</pubDate>
+    <pubDate>Thu, 01 Oct 2026 13:09:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -515,7 +524,7 @@
     <link>https://itihas.review/example_setttings_for_player_enforced_games.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/example_setttings_for_player_enforced_games.html</guid>
-    <pubDate>Thu, 01 Oct 2026 00:37:00 +0000</pubDate>
+    <pubDate>Thu, 01 Oct 2026 13:07:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -524,7 +533,16 @@
     <link>https://itihas.review/claudish_isn_t_beige.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/claudish_isn_t_beige.html</guid>
-    <pubDate>Thu, 01 Oct 2026 00:25:00 +0000</pubDate>
+    <pubDate>Thu, 01 Oct 2026 12:55:00 +0000</pubDate>
+
+    <description><![CDATA[]]></description>
+  </item>
+  <item>
+    <title>mutually enforced reality pruning</title>
+    <link>https://itihas.review/mutually_enforced_reality_pruning.html</link>
+    <author>nixbld@localhost (itihas)</author>
+    <guid isPermaLink="false">https://itihas.review/mutually_enforced_reality_pruning.html</guid>
+    <pubDate>Fri, 18 Sep 2026 18:42:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -538,20 +556,11 @@
     <description><![CDATA[]]></description>
   </item>
   <item>
-    <title>mutually enforced reality pruning</title>
-    <link>https://itihas.review/mutually_enforced_reality_pruning.html</link>
-    <author>nixbld@localhost (itihas)</author>
-    <guid isPermaLink="false">https://itihas.review/mutually_enforced_reality_pruning.html</guid>
-    <pubDate>Fri, 18 Sep 2026 06:12:00 +0000</pubDate>
-
-    <description><![CDATA[]]></description>
-  </item>
-  <item>
     <title>YKINMKBYKIOK, AKA kinktomato</title>
     <link>https://itihas.review/ykinmkbykiok.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/ykinmkbykiok.html</guid>
-    <pubDate>Tue, 25 Aug 2026 02:02:00 +0000</pubDate>
+    <pubDate>Tue, 25 Aug 2026 14:32:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -569,7 +578,7 @@
     <link>https://itihas.review/thumb_key_hardware_edition.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/thumb_key_hardware_edition.html</guid>
-    <pubDate>Tue, 11 Aug 2026 02:03:00 +0000</pubDate>
+    <pubDate>Tue, 11 Aug 2026 14:33:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -583,6 +592,15 @@
     <description><![CDATA[]]></description>
   </item>
   <item>
+    <title>Grove, Andrew, High Output Management</title>
+    <link>https://itihas.review/groveHighOutputManagement1983.html</link>
+    <author>nixbld@localhost (itihas)</author>
+    <guid isPermaLink="false">https://itihas.review/groveHighOutputManagement1983.html</guid>
+    <pubDate>Sat, 16 May 2026 13:15:00 +0000</pubDate>
+
+    <description><![CDATA[]]></description>
+  </item>
+  <item>
     <title>Project management (and project management software, and project management literature)</title>
     <link>https://itihas.review/20250717141006-project_management_lessons_in_software_and_tooling.html</link>
     <author>nixbld@localhost (itihas)</author>
@@ -592,20 +610,11 @@
     <description><![CDATA[]]></description>
   </item>
   <item>
-    <title>Grove, Andrew, High Output Management</title>
-    <link>https://itihas.review/groveHighOutputManagement1983.html</link>
-    <author>nixbld@localhost (itihas)</author>
-    <guid isPermaLink="false">https://itihas.review/groveHighOutputManagement1983.html</guid>
-    <pubDate>Sat, 16 May 2026 00:45:00 +0000</pubDate>
-
-    <description><![CDATA[]]></description>
-  </item>
-  <item>
     <title>repercussions and summer thunder and unscrupulous intentions</title>
     <link>https://itihas.review/repercussions_and_summer_thunder_and_unscrupulous_intentions.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/repercussions_and_summer_thunder_and_unscrupulous_intentions.html</guid>
-    <pubDate>Fri, 15 May 2026 21:27:00 +0000</pubDate>
+    <pubDate>Sat, 16 May 2026 09:57:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -614,7 +623,7 @@
     <link>https://itihas.review/processes_not_goals.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/processes_not_goals.html</guid>
-    <pubDate>Fri, 15 May 2026 03:13:00 +0000</pubDate>
+    <pubDate>Fri, 15 May 2026 15:43:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -664,6 +673,24 @@
     <description><![CDATA[]]></description>
   </item>
   <item>
+    <title>write tools for love</title>
+    <link>https://itihas.review/write_tools_for_love.html</link>
+    <author>nixbld@localhost (itihas)</author>
+    <guid isPermaLink="false">https://itihas.review/write_tools_for_love.html</guid>
+    <pubDate>Tue, 05 May 2026 17:01:00 +0000</pubDate>
+
+    <description><![CDATA[]]></description>
+  </item>
+  <item>
+    <title>Bayesian networks come in equivalence classes</title>
+    <link>https://itihas.review/bayesian_networks_come_in_equivalence_classes.html</link>
+    <author>nixbld@localhost (itihas)</author>
+    <guid isPermaLink="false">https://itihas.review/bayesian_networks_come_in_equivalence_classes.html</guid>
+    <pubDate>Tue, 05 May 2026 16:58:00 +0000</pubDate>
+
+    <description><![CDATA[]]></description>
+  </item>
+  <item>
     <title>Full-text search on a budget: Xapian | End Point Dev</title>
     <link>https://itihas.review/full_text_search_on_a_budget_xapian_end_point_dev.html</link>
     <author>nixbld@localhost (itihas)</author>
@@ -678,24 +705,6 @@
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/half_remembered.html</guid>
     <pubDate>Tue, 05 May 2026 14:04:00 +0000</pubDate>
-
-    <description><![CDATA[]]></description>
-  </item>
-  <item>
-    <title>write tools for love</title>
-    <link>https://itihas.review/write_tools_for_love.html</link>
-    <author>nixbld@localhost (itihas)</author>
-    <guid isPermaLink="false">https://itihas.review/write_tools_for_love.html</guid>
-    <pubDate>Tue, 05 May 2026 04:31:00 +0000</pubDate>
-
-    <description><![CDATA[]]></description>
-  </item>
-  <item>
-    <title>Bayesian networks come in equivalence classes</title>
-    <link>https://itihas.review/bayesian_networks_come_in_equivalence_classes.html</link>
-    <author>nixbld@localhost (itihas)</author>
-    <guid isPermaLink="false">https://itihas.review/bayesian_networks_come_in_equivalence_classes.html</guid>
-    <pubDate>Tue, 05 May 2026 04:28:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -731,7 +740,7 @@
     <link>https://itihas.review/structure_the_new_yorker.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/structure_the_new_yorker.html</guid>
-    <pubDate>Mon, 04 May 2026 01:12:00 +0000</pubDate>
+    <pubDate>Mon, 04 May 2026 13:42:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -763,6 +772,24 @@
     <description><![CDATA[]]></description>
   </item>
   <item>
+    <title>Quotes from the introduction to  /Left Hand Of Darkness/</title>
+    <link>https://itihas.review/20221101155800-uklg_comment_about_absolute_belief_coexisting_with_knowledge_that_one_has_no_reason_to_believe_and_many_to_disbelieve_is_weirdly_useful_for_a_textbook_also.html</link>
+    <author>nixbld@localhost (itihas)</author>
+    <guid isPermaLink="false">https://itihas.review/20221101155800-uklg_comment_about_absolute_belief_coexisting_with_knowledge_that_one_has_no_reason_to_believe_and_many_to_disbelieve_is_weirdly_useful_for_a_textbook_also.html</guid>
+    <pubDate>Mon, 09 Feb 2026 20:17:00 +0000</pubDate>
+
+    <description><![CDATA[]]></description>
+  </item>
+  <item>
+    <title>The artist deals with what cannot be said in words.</title>
+    <link>https://itihas.review/20221101155800-uklg_comment_about_absolute_belief_coexisting_with_knowledge_that_one_has_no_reason_to_believe_and_many_to_disbelieve_is_weirdly_useful_for_a_textbook_also.html</link>
+    <author>nixbld@localhost (itihas)</author>
+    <guid isPermaLink="false">https://itihas.review/20221101155800-uklg_comment_about_absolute_belief_coexisting_with_knowledge_that_one_has_no_reason_to_believe_and_many_to_disbelieve_is_weirdly_useful_for_a_textbook_also.html</guid>
+    <pubDate>Mon, 09 Feb 2026 20:17:00 +0000</pubDate>
+
+    <description><![CDATA[]]></description>
+  </item>
+  <item>
     <title>Forcing games</title>
     <link>https://itihas.review/20210522205200-forcing_games.html</link>
     <author>nixbld@localhost (itihas)</author>
@@ -781,29 +808,11 @@
     <description><![CDATA[]]></description>
   </item>
   <item>
-    <title>Quotes from the introduction to  /Left Hand Of Darkness/</title>
-    <link>https://itihas.review/20221101155800-uklg_comment_about_absolute_belief_coexisting_with_knowledge_that_one_has_no_reason_to_believe_and_many_to_disbelieve_is_weirdly_useful_for_a_textbook_also.html</link>
-    <author>nixbld@localhost (itihas)</author>
-    <guid isPermaLink="false">https://itihas.review/20221101155800-uklg_comment_about_absolute_belief_coexisting_with_knowledge_that_one_has_no_reason_to_believe_and_many_to_disbelieve_is_weirdly_useful_for_a_textbook_also.html</guid>
-    <pubDate>Mon, 09 Feb 2026 06:47:00 +0000</pubDate>
-
-    <description><![CDATA[]]></description>
-  </item>
-  <item>
-    <title>The artist deals with what cannot be said in words.</title>
-    <link>https://itihas.review/20221101155800-uklg_comment_about_absolute_belief_coexisting_with_knowledge_that_one_has_no_reason_to_believe_and_many_to_disbelieve_is_weirdly_useful_for_a_textbook_also.html</link>
-    <author>nixbld@localhost (itihas)</author>
-    <guid isPermaLink="false">https://itihas.review/20221101155800-uklg_comment_about_absolute_belief_coexisting_with_knowledge_that_one_has_no_reason_to_believe_and_many_to_disbelieve_is_weirdly_useful_for_a_textbook_also.html</guid>
-    <pubDate>Mon, 09 Feb 2026 06:47:00 +0000</pubDate>
-
-    <description><![CDATA[]]></description>
-  </item>
-  <item>
     <title>write you a prospective: record the process of deciding on a product</title>
     <link>https://itihas.review/20260208165231-write_you_a_prospective_record_the_process_of_deciding_on_a_product.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/20260208165231-write_you_a_prospective_record_the_process_of_deciding_on_a_product.html</guid>
-    <pubDate>Sun, 08 Feb 2026 03:31:00 +0000</pubDate>
+    <pubDate>Sun, 08 Feb 2026 17:01:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -822,6 +831,15 @@
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/20241009112555-in-the-time-it-took-to-say-thi.html</guid>
     <pubDate>Mon, 19 Jan 2026 21:40:00 +0000</pubDate>
+
+    <description><![CDATA[]]></description>
+  </item>
+  <item>
+    <title>GEM Anscombe should have been on github</title>
+    <link>https://itihas.review/20251106135647-gem_anscombe_should_have_been_on_github.html</link>
+    <author>nixbld@localhost (itihas)</author>
+    <guid isPermaLink="false">https://itihas.review/20251106135647-gem_anscombe_should_have_been_on_github.html</guid>
+    <pubDate>Mon, 19 Jan 2026 17:36:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>
@@ -862,6 +880,33 @@
     <description><![CDATA[]]></description>
   </item>
   <item>
+    <title>APIs as tool spec</title>
+    <link>https://itihas.review/20260119165311-apis_as_tool_spec.html</link>
+    <author>nixbld@localhost (itihas)</author>
+    <guid isPermaLink="false">https://itihas.review/20260119165311-apis_as_tool_spec.html</guid>
+    <pubDate>Mon, 19 Jan 2026 16:54:00 +0000</pubDate>
+
+    <description><![CDATA[]]></description>
+  </item>
+  <item>
+    <title>selection is an atom of design</title>
+    <link>https://itihas.review/20260119161426-selection_is_an_atom_of_design.html</link>
+    <author>nixbld@localhost (itihas)</author>
+    <guid isPermaLink="false">https://itihas.review/20260119161426-selection_is_an_atom_of_design.html</guid>
+    <pubDate>Mon, 19 Jan 2026 16:28:00 +0000</pubDate>
+
+    <description><![CDATA[]]></description>
+  </item>
+  <item>
+    <title>purpose-built ontologies</title>
+    <link>https://itihas.review/20260119161103-purpose_built_ontologies.html</link>
+    <author>nixbld@localhost (itihas)</author>
+    <guid isPermaLink="false">https://itihas.review/20260119161103-purpose_built_ontologies.html</guid>
+    <pubDate>Mon, 19 Jan 2026 16:26:00 +0000</pubDate>
+
+    <description><![CDATA[]]></description>
+  </item>
+  <item>
     <title>Stalking the Wild Onji:</title>
     <link>https://itihas.review/20210915125400-stalking_the_wild_onji.html</link>
     <author>nixbld@localhost (itihas)</author>
@@ -871,56 +916,11 @@
     <description><![CDATA[]]></description>
   </item>
   <item>
-    <title>GEM Anscombe should have been on github</title>
-    <link>https://itihas.review/20251106135647-gem_anscombe_should_have_been_on_github.html</link>
-    <author>nixbld@localhost (itihas)</author>
-    <guid isPermaLink="false">https://itihas.review/20251106135647-gem_anscombe_should_have_been_on_github.html</guid>
-    <pubDate>Mon, 19 Jan 2026 04:06:00 +0000</pubDate>
-
-    <description><![CDATA[]]></description>
-  </item>
-  <item>
-    <title>APIs as tool spec</title>
-    <link>https://itihas.review/20260119165311-apis_as_tool_spec.html</link>
-    <author>nixbld@localhost (itihas)</author>
-    <guid isPermaLink="false">https://itihas.review/20260119165311-apis_as_tool_spec.html</guid>
-    <pubDate>Mon, 19 Jan 2026 03:24:00 +0000</pubDate>
-
-    <description><![CDATA[]]></description>
-  </item>
-  <item>
-    <title>selection is an atom of design</title>
-    <link>https://itihas.review/20260119161426-selection_is_an_atom_of_design.html</link>
-    <author>nixbld@localhost (itihas)</author>
-    <guid isPermaLink="false">https://itihas.review/20260119161426-selection_is_an_atom_of_design.html</guid>
-    <pubDate>Mon, 19 Jan 2026 02:58:00 +0000</pubDate>
-
-    <description><![CDATA[]]></description>
-  </item>
-  <item>
-    <title>purpose-built ontologies</title>
-    <link>https://itihas.review/20260119161103-purpose_built_ontologies.html</link>
-    <author>nixbld@localhost (itihas)</author>
-    <guid isPermaLink="false">https://itihas.review/20260119161103-purpose_built_ontologies.html</guid>
-    <pubDate>Mon, 19 Jan 2026 02:56:00 +0000</pubDate>
-
-    <description><![CDATA[]]></description>
-  </item>
-  <item>
     <title>Fuck wasm-pack</title>
     <link>https://itihas.review/20251209184154-fuck_wasm_pack.html</link>
     <author>nixbld@localhost (itihas)</author>
     <guid isPermaLink="false">https://itihas.review/20251209184154-fuck_wasm_pack.html</guid>
-    <pubDate>Thu, 15 Jan 2026 21:41:00 +0000</pubDate>
-
-    <description><![CDATA[]]></description>
-  </item>
-  <item>
-    <title>The Quarantine Cookbook: An Unfinished Isolation Journal</title>
-    <link>https://itihas.review/cookbook.html</link>
-    <author>nixbld@localhost (itihas)</author>
-    <guid isPermaLink="false">https://itihas.review/cookbook.html</guid>
-    <pubDate>Thu, 15 Jan 2026 19:17:00 +0000</pubDate>
+    <pubDate>Fri, 16 Jan 2026 11:11:00 +0000</pubDate>
 
     <description><![CDATA[]]></description>
   </item>

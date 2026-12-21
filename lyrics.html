@@ -1,0 +1,665 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>good lyrics</title>
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-c:before { content: 'C'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="static/styles/org.css"/>
+<link rel="icon" type="image/x-icon" href="/static/images/favicon.svg">
+</head>
+<body>
+<div id="preamble" class="status">
+<div id="org-div-home-and-up">
+<a accesskey="a" href="./"> Home </a> | <a accesskey="a" href="archive"> Archive </a>
+</div>
+</div>
+<div id="content" class="content">
+<h1 class="title">good lyrics</h1>
+<div class="page-meta">
+<span class="page-stage score-budding" title="review score: 4" role="img" aria-label="budding">🌿</span>
+<span class="page-tags">tags: <a class="tag" href="tag-foreverhaven"><span class="foreverhaven">foreverhaven</span></a></span>
+<span class="page-mtimes">updated: <time datetime="2026-12-19T09:18">2026-12-19 Sat 09:18</time>, <time datetime="2026-12-19T09:17">2026-12-19 Sat 09:17</time></span>
+<span class="page-crossposts">crossposted: <a href="https://itihasic.substack.com/p/good-lyrics">substack</a></span>
+</div>
+<p>
+<a href="https://wadapan.substack.com/">wadapan</a> conducted a session on lyrics at Inkhaven, and it's been playing in my head&hellip;
+</p>
+
+<p>
+Here are the bits I kept<sup><a id="fnr.1" class="footref" href="#fn.1" role="doc-backlink">1</a></sup>:
+</p>
+<ul class="org-ul">
+<li>Write lyrics like you could speak them naturally.</li>
+<li>Proper rhymes are good. Proper meter is good. Don't tolerate slant rhymes and such, just because they sound okay when you sing them. Use <a href="https://www.rhymezone.com/">RhymeZone</a>. Commit to your form.</li>
+<li>Your first line that you think of will be excellent; the line that rhymes with it will start a new thread. Transpose these! It will work better.</li>
+<li>Good songs are about at least two things: there's a hidden theme underneath the theme.</li>
+<li>Examples of good lyricists and bad, good lyrics and bad.
+<ul class="org-ul">
+<li>Aesop Rock does not make the list. I agree with this take, even though I really like <a href="https://www.youtube.com/watch?v=npcGql9Ir6Y"><i>Rings</i></a>; his lines are overworked.<sup><a id="fnr.2" class="footref" href="#fn.2" role="doc-backlink">2</a></sup></li>
+</ul></li>
+</ul>
+
+<p>
+Good advice for the most part, at least in principle. In practice, in session, the advice did not quite work for me; I spent an hour starting and stopping the process. Lots of little song fragments occurred to me, but nothing clicked, nothing turned itself into anything more the way it should with good poetry. I've spent some time wondering why.
+</p>
+
+<p>
+Some conjectures:
+</p>
+
+<ul class="org-ul">
+<li>His ear for prosody does a lot of the heavy lifting for how he tends to think about lyrics. He doesn't speak to it much at all.</li>
+<li>It's unclear to me that we share taste in lyrics. This is mysterious; he <i>writes</i> songs I like, but the words tend to skate over my brain&hellip;I expect they are the sort of song I'd have to listen to several times to be able to unpack.</li>
+<li>He tends to teach (and maybe think) in terms of <i>what's good, what's not</i>, where I tend to prefer methods that focus on <i>mechanics</i>. My <a href="https://www.lesswrong.com/tag/babble-and-prune">prune module</a> is already kind of overpowered, and when it disagrees with a teacher I tend to get blocked up, tangled in two competing sets of tastes.</li>
+</ul>
+
+<p>
+All this said, he does have excellent taste, and did a good job unpacking the mechanics of his process. I just don't share that process, quite, and would perhaps have been more helped by a closer look at the mechanics of the <i>product</i>.
+</p>
+
+<p>
+So what <i>are</i> those mechanics? How does a song work?
+</p>
+<div id="outline-container-mechanics" class="outline-2">
+<h2 id="mechanics">mechanics</h2>
+<div class="outline-text-2" id="text-mechanics">
+<p>
+What is prosody? How do words work in time? How do words work with music?
+</p>
+
+<p>
+There's a simple(ish) canonical answer to this, echoing wadapan's point about writing lyrics like they might be natural dialogue: words were spoken artifacts first. They take time to say. We imbue meaning in cadence, stress, emphasis, pause. When you leverage this embedding-in-time to create repetition and structure, it is pleasing for similar reasons to why music is pleasing. The study of the subject will reveal a thousand subtleties of form and naturalness, but the best instrument you have, ultimately, to learn the subject, is <i>ear</i> &ndash; the use of your own taste as an instrument<sup><a id="fnr.3" class="footref" href="#fn.3" role="doc-backlink">3</a></sup>.
+</p>
+
+<p>
+I have a good ear for poetry, but poetry's different. It lives on a page and in subvocalization. You read it how you'd speak, and as you speak, the structure of the poem suggests itself to you &ndash; where the stresses are, where you ought to pause or break. You can leverage the structure of pause and emphasis inside the naturally-spoken thing that unfolds into your audio loop as you read; you can leverage layout on a page, how the ideas organize themselves in your working memory; you can leverage convention, as in haikus where you write inside / alongside a rich existing protocol, to create or modulate expectation and surprise.
+</p>
+
+<p class="verse">
+I, too, dislike it: there are things that are important beyond<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;all this fiddle.<br />
+&nbsp;&nbsp;&nbsp;Reading it, however, with a perfect contempt for it, one<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;discovers in<br />
+&nbsp;&nbsp;&nbsp;it after all, a place for the genuine.<br />
+</p>
+<ul class="org-ul">
+<li><i>Poetry</i>, Marianne Moore</li>
+</ul>
+
+<p>
+Lyrics are different: they come unspooled in time. They are entangled with the music, and the music dictates the pace. (The pace is in the first place <i>dictated</i>, rather than merely suggested.) Lyrics don't have a <i>space</i> dimension, and they organize themselves in your memory <i>in terms of the music</i>, in terms of a <i>given</i> time and beat. You get a different configuration space in which to write than you do with poetry: the music gives you extra degrees of freedom, but you're constrained by the requirement to make the lyrics and the music make sense together. You don't get the freedom of the scan-rescan, of the page doing some of the organizing for you: lyrics, like poetic forms meant for speech first, are experienced diachronically, as a succession of moments<sup><a id="fnr.4" class="footref" href="#fn.4" role="doc-backlink">4</a></sup>. You have to rely on a listener's memory to retain and build up impressions, so the form of the words themselves, the repetition, consonance, sentence structure, etc. have to do much more work. And of course you have an entirely different set of conventions to play in.
+</p>
+
+
+<p class="verse">
+I know what I said<br />
+Was heat of the moment<br />
+But there's a little truth in between the words we've spoken<br />
+It's a little late now to fix a heart that's broken<br />
+Please don't ask me where I'm goin'<br />
+'Cause I don't know<br />
+</p>
+<ul class="org-ul">
+<li><a href="https://www.youtube.com/watch?v=a_LIHdiC3mY"><i>Till It Happens to You</i></a>, Corinne Bailey Rae</li>
+</ul>
+
+<p>
+A gloss: all writing is setup and payoff. You say the thing that sets up an expectation, and you break it.<sup><a id="fnr.5" class="footref" href="#fn.5" role="doc-backlink">5</a></sup> Chain these together, interweave them, leverage one payoff for another setup, and you create rhythm, structure.
+</p>
+
+<p>
+There's a little garden-path flavor to how these lines are constructed. <i>I know what I said</i> could be a sentence in its own right. <i>Was heat of the moment</i> retroactively turns it into a relative clause.
+</p>
+
+<p>
+In the third line, she doubles the rhythm. The structure recapitulates, but she's allowed herself a little more connection between the parts of the line: <i>But there's a little truth</i> makes less sense on its own than does <i>I know what I said</i>.
+</p>
+
+<p>
+By the time you get to line four, the structure is set up; but really line four could have been cut up the way lines one and two were; it's line three that <i>uses</i> the halved duration, which is correct because it's the line that does the setting up. That's where that first payoff lives.
+</p>
+
+<p>
+<i>Please</i> takes a whole 1 1/2 (or 1 2/3) beats. <i>'Cause I don't know</i> takes six, IIRC. The lyric holds a form that mostly makes sense on its own, while the music bunches and stretches, runs along where the connections are and dwells where the emphases live. There are <i>two</i> meters running, in dialogue with each other.
+</p>
+
+<p>
+She builds the sentences this way, with similar structures, the repeated conceit of mostly-coherent first halves and dependent second halves, because the song needs a second structure to anchor to. The strung-out rhythm needs the support.
+</p>
+
+<p>
+I think the poetic content of a lyric is often lost on me unless the music and lyrics are somehow deeply entangled. You can tell when a song is built in a way where neither the lyrics nor the music would make sense without each other &ndash; or where they only make <i>some</i> of the sense that they otherwise would. This is my favorite thing for a song to be.
+</p>
+
+
+<p class="verse">
+A heart that's full up like a landfill<br />
+A job that slowly kills you<br />
+Bruises that won't heal<br />
+</p>
+<ul class="org-ul">
+<li><a href="https://www.youtube.com/watch?v=IwiIb8VmWGo"><i>No Surprises</i></a>, Radiohead (but I'm linking the Roman GianArthur ft. Janelle Monae cover)</li>
+</ul>
+
+<p>
+Internal rhyme! What is the internal rhyme doing, in this particular spot? It moves the lyric-rhythm <i>faster</i> than the music-rhythm. A little pocket of strangeness forms between <i>you</i> and <i>Bruises</i>, where the pause feels both longer and shorter than it is.
+</p>
+
+<p>
+It sounds like that as it's read; Radiohead tends to write lyrics that do just work as poetry.
+</p>
+
+
+<p class="verse">
+Kiss me, beneath the bearded barley<br />
+Nightly, beside the green, green grass<br />
+Swing, swing, swing the spinning step<br />
+You wear those shoes and I will wear that dress, oh<br />
+</p>
+<ul class="org-ul">
+<li><a href="https://www.youtube.com/watch?v=Jnq9wPDoDKg"><i>Kiss Me</i></a>, Sixpence None The Richer</li>
+</ul>
+
+<p>
+<i>Kiss me</i>, <i>nightly</i>, <i>swing, swing</i>, all have a rest after them. This is the parent structure. Within that, they're using word repetition. <i>Green</i> is repeated twice, but <i>swing</i> thrice. It makes the third time a surprise, which has been deliberately placed after the pause to punch it up. All the alliteration is also fun for the mouth. Each line gets its own consonant.
+</p>
+
+<p>
+The last line breaks the pattern: the first word comes on the downbeat. It adds a little variation and speeds things up; lets us know we're moving into the second verse.
+</p>
+
+<p>
+On their own, these lyrics are simple, even facile. I wonder if a lyric <i>has</i> to be simpler than a poem, as a simple matter of constraint-solving. Rap is an interesting example space in this regard: the answer seems comprehensively to be <i>no</i>, unless you count in the fact that music consumes some of the degrees of freedom you have available to write in. Probably this is straightforwardly why there are so many more songs out there in 4/4 with three chords; less to worry about for the songwriter and listener both.
+</p>
+
+
+<p class="verse">
+Little hellions, kids feelin' rebellious<br />
+Embarrassed that their parents still listen to Elvis<br />
+They start feelin' like prisoners, helpless<br />
+'Til someone comes along on a mission and yells, "Bitch!"<br />
+</p>
+<ul class="org-ul">
+<li><a href="https://www.youtube.com/watch?v=YVkUvmDQ3HY"><i>Without Me</i></a>, Eminem</li>
+</ul>
+
+<p>
+God, I could go on and on (embarrassing). All the consonance. All the <i>slant</i> consonance. Eminem writes like he's hanging words on a clothesline, and the downbeats are the pins. Pauses are just where the empty spaces go. But it all winds up <i>theatrical</i>, like Mark Antony's speech in Shakespeare's <i>Julius Caesar</i>. He veers polemical for a setup, and yells <i>Bitch!</i> like the punchline it is. That is a non-diegetic <i>Bitch!</i>. That is part of the instrumentation. That <i>Bitch!</i> lived on its own track in the DAW.
+</p>
+
+<p>
+Look at <i>listen to Elvis</i>. ee-eh-oo-eh-ee. Have a little vowel-palindrome in there, just because. Does he even hear words, or just phonemes? The beginner Go player sees stones, the intermediate sees plays, the expert sees stones again.
+</p>
+</div>
+</div>
+<div id="outline-container-cultural-complications" class="outline-2">
+<h2 id="cultural-complications">cultural complications</h2>
+<div class="outline-text-2" id="text-cultural-complications">
+<p>
+I have something akin to a mixed accent in song taste. Lyrics in Hindi, Urdu, and Telugu work <i>very differently</i>. Partly this is because of SOV word order: you can pack all the poetics into the noun phrases, and the verb comes at the end and <i>lands</i>, makes the whole thing move. Ghazals as a poetic form only really work in SOV &ndash; you use the same word at the end (the <i>radif</i>), over and over and over. Instead of a <i>rhyme</i> scheme, you have a <i>repetition</i> scheme.
+</p>
+
+<p class="verse">
+Aisi uljhi nazar unse hat-thi nahin<br />
+Dant se reshmi dor kat-thi nahin<br />
+Umr kab ki baras ke sufed ho gayi<br />
+Kaari badri jawani ki chat-thi nahin<br />
+<br />
+(The way my gaze is tangled with her, it won't move off<br />
+My teeth won't cut silk thread anymore<br />
+It's been a while that age has been raining white onto me<br />
+But the black cloud of youth hasn't cleared yet)<br />
+<br />
+</p>
+<ul class="org-ul">
+<li><a href="https://www.youtube.com/watch?v=hQ3dcgFKPIY"><i>Dil to Baccha Hai Ji</i></a>, Rahat Fateh Ali Khan &amp; Gulzar; the noob choice for ghazal appreciators (because I am a noob)</li>
+</ul>
+
+<p>
+("nahin" means "not" here; functions a bit like "pas" in French)
+</p>
+
+<p>
+The rhymes are all internal rhymes &ndash; the one before the end (the <i>qafiya</i>), plus whatever other consonances you feel like throwing in. There is a multiplicity of forms and meters, all quite strict, because ghazals are a spoken form first: like lyrics, they don't presume the page. You want to give a listener at a <i>mushaira</i> something to anchor to. They were also often commissioned <i>for</i> a composer or a singer, meaning the meter was also a workman's tool: lyricists and singers negotiated over the meter they wanted to work in.<sup><a id="fnr.6" class="footref" href="#fn.6" role="doc-backlink">6</a></sup>
+</p>
+
+
+<p>
+Sometimes the <i>radif</i> is a verb, sometimes an adverb or a preposition (well, a <i>post</i>-position); sometimes each line is a sentence fragment, and so it's a noun or a noun phrase. The point in all cases is that the word or phrase at the end is <i>verblike</i> in grammatical function &ndash; something that accommodates both a subject and an object, each decorated with as much conjunction or relativization as you like. In English, you have to put the verb or the preposition at the <i>front</i> to achieve the same kind of repetitive structure, which makes for punchline before setup. In most cases it's unforgivably corny, and even when it works you're never escaping the corny allegations.
+</p>
+
+<p class="verse">
+I'm the darkness in the light<br />
+I'm the leftness in the right<br />
+I'm the rightness in the wrong<br />
+I'm the shortness in the long<br />
+</p>
+<ul class="org-ul">
+<li><a href="https://www.youtube.com/watch?v=HuRx8ajKZkw"><i>Gin Soaked Boy</i></a>, The Divine Comedy</li>
+</ul>
+
+<p>
+Corny. I like it, it's well set up, it's doing all sorts of cool shit in there, but it's corny.
+</p>
+
+<p class="verse">
+And I don't wanna talk about anythin'<br />
+I don't wanna talk about anythin'<br />
+I wanna kiss, kiss your eyes again<br />
+Wanna witness your eyes lookin'<br />
+I don't wanna talk about anyone<br />
+I don't wanna talk about anyone<br />
+I wanna sleep in your car while you're drivin'<br />
+Lay on your lap when I'm cryin'<br />
+</p>
+<ul class="org-ul">
+<li><a href="https://www.youtube.com/watch?v=Bs4MffKz9rk"><i>anything</i></a>, Adrianne Lenker</li>
+</ul>
+
+<p>
+Better. But lots of repetition, in a chorus, where it works better, because choruses are allowed to be more chant-like. The moment she has to say something new, she breaks form.
+</p>
+
+
+<p class="verse">
+It's not the energy reeling<br />
+Nor the lines in your face<br />
+Nor the clouds on the ceiling<br />
+Nor the clouds in space<br />
+</p>
+<ul class="org-ul">
+<li><a href="https://www.youtube.com/watch?v=3IZcRVhY6pI"><i>Not</i></a>, Big Thief</li>
+</ul>
+
+<p>
+Best I've found so far. Post-nominal modifiers to the rescue. Front-load a noun, mess with it as much as you like.
+</p>
+
+
+<p class="verse">
+Eru senaga kosam mittini thavvithe ekenga thagilina lanke binde laaga<br />
+Yentha sakkagunnave<br />
+Lacchimi yentha sakkagunnave<br />
+Sintha settu yekki siguru koyyabothe sethiki andina sandamaama laaga<br />
+Yentha sakkagunnave<br />
+Lacchimi yentha sakkagunnave<br />
+<br />
+(When you're digging for a chickpea root and you find a brass pot out of nowhere &ndash; that's how pleasing you are, Lakshmi, that's how nice you are<br />
+When you're climbing a tamarind tree to pluck a shoot and somehow the moon comes into your hand &ndash; that's how nice you are, Lakshmi, that's how nice you are)<br />
+</p>
+<ul class="org-ul">
+<li><a href="https://www.youtube.com/watch?v=9MjeQfa3Wyg"><i>Yentha Sakkagunnave</i></a>, Devi Sri Prasad &amp; Chandrabose; the noob choice for Telugu/Telangana lyric appreciators (because I am a noob)</li>
+</ul>
+
+<p>
+It just doesn't fucking <i>work</i> in English, see? I don't want to have that "when&hellip;that's" container. I don't want to open with "you're as delightful as when &hellip;" I just want the end to be the place where the verb goes. Similes are just <i>better</i> when you can do that.
+</p>
+
+<p>
+This is the core clue from which I'm beginning to unpack the "mixed accent": when you change the intended word order, things break. When you change how the semantics of a sentence unfold in time, things break.
+</p>
+
+<p>
+I think it's a similar linguistic-poetic entanglement as Chinese has with puns &ndash; it's much easier to build metaphors out of words that come prepackaged with overloaded meanings, but when you reach for that in English, you fail hard.<sup><a id="fnr.7" class="footref" href="#fn.7" role="doc-backlink">7</a></sup>
+</p>
+</div>
+</div>
+<div id="outline-container-the-deplorable-state-of-the-hybrid" class="outline-2">
+<h2 id="the-deplorable-state-of-the-hybrid">the deplorable state of the hybrid poetics</h2>
+<div class="outline-text-2" id="text-the-deplorable-state-of-the-hybrid">
+<p>
+See <a href="blunt_force_ethnic_credibility_som_mai_nguyen">Som-Mai Nguyen, "real eyes / realize / real lies"</a>.<sup><a id="fnr.8" class="footref" href="#fn.8" role="doc-backlink">8</a></sup> Evisceration.
+</p>
+
+<p>
+Haterism takes up so much of my mental space: it's kind of hard to deal with the way haters see connections so clearly. To all appearances, Som-Mai Nguyen hits the nail on the head with the tendency of diaspora writers to fumble the work of translating <i>poetic sensibilities</i> back to a language that doesn't support them clearly: you can fail and still be lauded, because it's all so new that there's a lot of low hanging fruit. But she undersells how hard the problem fucking <i>is</i>, and while her lack of sympathy for the solvers of it is understandable<sup><a id="fnr.9" class="footref" href="#fn.9" role="doc-backlink">9</a></sup> &ndash; <i>cry me a river, "fictive lookalike kin"</i> &ndash; it doesn't actually solve the problem, or <i>us</i> as a problem. We're still out here after all that, fumbling our way through the no-man's-land between two cultures that were never supposed to be touching<sup><a id="fnr.10" class="footref" href="#fn.10" role="doc-backlink">10</a></sup>, and sure there's a power imbalance between the two that makes our failures ungraceful, evil even if sufficiently mishandled; but we can't <i>not</i> try. How the fuck else am I supposed to make sense of myself or anything, if not through the use of these ridiculous languages I've been half-taught?
+</p>
+
+<p>
+The rage comes easy, the desire to try comes easy, but the problem is not easy. You're being asked to invent a new hybrid poetics from scratch, and your failures are evil, so you're not allowed to fail in public until the thing you have is at least good enough to work.
+</p>
+
+<p>
+I had to spend quite some time sorting out my issues with code-switching and accent confusion in middle school. It was a humiliating interlude, full of years of marbles in my mouth. But it taught me how the sounds of words work &ndash; how cadence works, why certain stresses go in certain places, what you can get away with slurring to which listener. I don't know that I'm that good at learning accents, but I'm pretty damn good at <i>designing</i> them.
+</p>
+
+<p>
+I return to that experience as a <i>guide</i>, as a blueprint for other work that's similarly shaped &ndash; work like this, like learning my own sense of song from inside the incompatibilities &ndash; but as I describe this experience directly, the way it lives in my head, it's somehow hard to keep the poor-me out of my voice. The sense that I'm doing something difficult. I am. But that's not the point.
+</p>
+</div>
+</div>
+<div id="outline-container-the-point-is-the-bit-that" class="outline-2">
+<h2 id="the-point-is-the-bit-that">the point is the bit that's fun</h2>
+<div class="outline-text-2" id="text-the-point-is-the-bit-that">
+<p>
+When I was a kid, we spent a year playing <i>Dil To Pagal Hai</i> on the VCR every night. I sang along to all the songs without knowing a lick of Hindi. We had another VCR of an animated Hercules film, and there was a line, <i>never give up, never give in</i>, which I heard as <i>labageeba, labageebi</i>; my dad made <i>so much fun</i> of me for this. I still kind of cringe to think about it. But that's how I hear things. That's how my taste has grown.
+</p>
+
+<p>
+I like how phrasing creates one of the support structures that a song hangs on. I like <i>prosody</i>.
+</p>
+
+<p>
+I wonder whether the craft of such things is the excuse I use to spend lots of time thinking about myself and how I see things, or the reason. It probably doesn't matter? As long as I take the caring-about-it part seriously.
+</p>
+
+<p>
+A month of Inkhaven has me thinking a lot about what writing is <i>for</i>. I walked in expecting to get good at a craft, that I happen to need the use of to think; and maybe indulging myself just a <i>little</i> bit. Like, have a cookie to keep you motivated, sort of thing. Stay motivated, keep some sprinkles.
+</p>
+
+<p>
+Emphatically, that is not what happened. Fun will take over, because <i>fun</i> tracks <i>what you care about</i>. This whole thing, none of it works unless you like what you're writing about. <i>Fun</i> is how taste feels from the inside.<sup><a id="fnr.11" class="footref" href="#fn.11" role="doc-backlink">11</a></sup>
+</p>
+
+<p>
+The trick, I think, is just this: take your fun seriously.
+</p>
+
+
+<p class="verse">
+What is this all about? Settle down, please don't yell or shout<br />
+The landlord, he lives downstairs, we'll get evicted, please don't be too loud<br />
+You say I'm passive-aggressive, how can I not be, when you're always talking at me<br />
+You say I'm unresponsive, yet here you are, talking over me<br />
+</p>
+<ul class="org-ul">
+<li><a href="https://www.youtube.com/watch?v=LFxB-LYipjo"><i>Concrete Wall</i></a>, Zee Avi</li>
+</ul>
+
+<p>
+This breaks several of wadapan's rules for lyrics: it's not natural dialogue, it's a slant rhyme and a repeated word, and it sits oddly on the beat. I fucking love it.
+</p>
+
+<p>
+On the 4/4, you have a scat track ("boom sh clap-clap, boom-sh-clap-clap") making one rhythm; and on top of that, the lyrics make a different rhythm altogether; straightforward for the first line, then moving around slowly, growing different feet as it grows more conversational. Stilted where the sentiment is stilted, gaining flow as the emotion escapes the rigidity, the control. It sets up a <i>groove</i>.
+</p>
+
+<p>
+The rules are made up. I like it and think it's fun when people make them up differently.
+</p>
+</div>
+</div>
+<div id="outline-container-further-reading" class="outline-2">
+<h2 id="further-reading">Further reading</h2>
+<div class="outline-text-2" id="text-further-reading">
+<p>
+My assignments to myself, to pull these various threads out further:
+</p>
+
+<ul class="org-ul">
+<li><sup><a id="fnr.12" class="footref" href="#fn.12" role="doc-backlink">12</a></sup>.</li>
+<li><sup><a id="fnr.13" class="footref" href="#fn.13" role="doc-backlink">13</a></sup>, Claude tells me, is the mechanical treatment of prosody I'm looking for, at least for line and structure.</li>
+<li><sup><a id="fnr.14" class="footref" href="#fn.14" role="doc-backlink">14</a></sup> talks about pauses and phrasing.</li>
+<li><sup><a id="fnr.15" class="footref" href="#fn.15" role="doc-backlink">15</a></sup>.</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-related" class="outline-2">
+<h2 id="related">Related</h2>
+<div class="outline-text-2" id="text-related">
+<p>
+<a href="20220715011054-poetry_of_structuralism">poetics of structuralism</a>
+</p>
+</div>
+</div>
+<div id="outline-container-backlinks" class="outline-3">
+<h3 id="backlinks">Backlinks</h3>
+<div class="outline-text-3" id="text-backlinks">
+</div>
+<ul class="org-ul">
+<li><a href="index">Review</a></li>
+</ul>
+</div>
+<div id="footnotes">
+<h2 class="footnotes">Footnotes: </h2>
+<div id="text-footnotes">
+
+<div class="footdef"><sup><a id="fn.1" class="footnum" href="#fnr.1" role="doc-backlink">1</a></sup> <div class="footpara" role="doc-footnote"><p class="footpara">
+writeup pending, apparently; when it drops I'll link to it. 
+</p></div></div>
+
+<div class="footdef"><sup><a id="fn.2" class="footnum" href="#fnr.2" role="doc-backlink">2</a></sup> <div class="footpara" role="doc-footnote"><p class="footpara">
+might be useful to get him to break down why <i>he</i> thinks Aesop Rock is bad. In theory, <i>Rings</i> meets all his criteria! So what is it that doesn't work?
+</p></div></div>
+
+<div class="footdef"><sup><a id="fn.3" class="footnum" href="#fnr.3" role="doc-backlink">3</a></sup> <div class="footpara" role="doc-footnote"><p class="footpara">
+Obligatory <a href="https://www.youtube.com/watch?v=Q1m9S6K-Kr4">Adam Neely video about it</a> 
+</p></div></div>
+
+<div class="footdef"><sup><a id="fn.4" class="footnum" href="#fnr.4" role="doc-backlink">4</a></sup> <div class="footpara" role="doc-footnote"><p class="footpara">
+Note to self: Old Navjyoti slides I have to make a ref-note for.
+</p></div></div>
+
+<div class="footdef"><sup><a id="fn.5" class="footnum" href="#fnr.5" role="doc-backlink">5</a></sup> <div class="footpara" role="doc-footnote"><p class="footpara">
+See <i>Nanette</i>.
+</p></div></div>
+
+<div class="footdef"><sup><a id="fn.6" class="footnum" href="#fnr.6" role="doc-backlink">6</a></sup> <div class="footpara" role="doc-footnote"><p class="footpara">
+<a href="https://azan-n.com">Azan</a> tells me that Nusrat will sing a <i>nazm</i> &ndash; blank-verse, allowed to be longer, dropping the <i>radif</i> and <i>qafiya</i> requirements, developing a single theme &ndash; just to flex.
+</p></div></div>
+
+<div class="footdef"><sup><a id="fn.7" class="footnum" href="#fnr.7" role="doc-backlink">7</a></sup> <div class="footpara" role="doc-footnote"><p class="footpara">
+I may be misunderstanding. Fortuitously, <a href="https://tenthousandflowertube.substack.com/p/what-makes-a-poetry-translation-bad">tubes has a two-part (so far) analysis of Chinese poetry translation</a> that suggests that prosody actually presents the greater difficulty in Chinese poetry translation.
+</p></div></div>
+
+<div class="footdef"><sup><a id="fn.8" class="footnum" href="#fnr.8" role="doc-backlink">8</a></sup> <div class="footpara" role="doc-footnote"><p class="footpara">
+speaking of things that play in my head 
+</p></div></div>
+
+<div class="footdef"><sup><a id="fn.9" class="footnum" href="#fnr.9" role="doc-backlink">9</a></sup> <div class="footpara" role="doc-footnote"><p class="footpara">
+Uncomfortably more than understandable; me and my brother had a whole damn moment when <i>Never Have I Ever</i> came out. We couldn't even make it through the trailer. <a href="https://web.archive.org/web/20180730044043/https://www.nytimes.com/2018/07/28/opinion/sunday/my-gay-voice.html">The rage of Caliban seeing his own face in a glass</a>.
+</p></div></div>
+
+<div class="footdef"><sup><a id="fn.10" class="footnum" href="#fnr.10" role="doc-backlink">10</a></sup> <div class="footpara" role="doc-footnote"><p class="footpara">
+related: (MacIntyre (2020) Whose Justice? Which Rationality?, Routledge, ), I think? He writes on how traditions clash with each other. It's been awhile since I read it.
+</p></div></div>
+
+<div class="footdef"><sup><a id="fn.11" class="footnum" href="#fnr.11" role="doc-backlink">11</a></sup> <div class="footpara" role="doc-footnote"><p class="footpara">
+The practice of rationality, begrudgingly as I practice it, has a good Bible. See <a href="20250127223351-fun_theory">Fun Theory</a>. Are the post-rats in the process of creating a rationalist Protestantism? There's an argument to be made that somebody should be.
+</p></div></div>
+
+<div class="footdef"><sup><a id="fn.12" class="footnum" href="#fnr.12" role="doc-backlink">12</a></sup> <div class="footpara" role="doc-footnote"><p class="footpara">Ali (2000) Ravishing DisUnities: Real Ghazals in English, Wesleyan University Press, .</p></div></div>
+
+<div class="footdef"><sup><a id="fn.13" class="footnum" href="#fnr.13" role="doc-backlink">13</a></sup> <div class="footpara" role="doc-footnote"><p class="footpara">Pattison (2009) Writing Better Lyrics, Writer's Digest Books, .</p></div></div>
+
+<div class="footdef"><sup><a id="fn.14" class="footnum" href="#fnr.14" role="doc-backlink">14</a></sup> <div class="footpara" role="doc-footnote"><p class="footpara">Hayes &amp; Kaun (1996) The Role of Phonological Phrasing in Sung and Chanted Verse, The Linguistic Review, <a href="https://www.brucehayes.org/papers/HayesAndKaunMetrics1996.pdf">https://www.brucehayes.org/papers/HayesAndKaunMetrics1996.pdf</a>.</p></div></div>
+
+<div class="footdef"><sup><a id="fn.15" class="footnum" href="#fnr.15" role="doc-backlink">15</a></sup> <div class="footpara" role="doc-footnote"><p class="footpara">Ohriner (2019) Flow: The Rhythmic Voice in Rap Music, Oxford University Press, .</p></div></div>
+
+
+</div>
+</div></div>
+<div id="postamble" class="status">
+<script data-goatcounter="https://itihas.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</div>
+</body>
+</html>
