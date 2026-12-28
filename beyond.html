@@ -1,0 +1,438 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Beyond</title>
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-c:before { content: 'C'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="static/styles/org.css"/>
+<link rel="icon" type="image/x-icon" href="/static/images/favicon.svg">
+</head>
+<body>
+<div id="preamble" class="status">
+<div id="org-div-home-and-up">
+<a accesskey="a" href="./"> Home </a> | <a accesskey="a" href="archive"> Archive </a>
+</div>
+</div>
+<div id="content" class="content">
+<h1 class="title">Beyond</h1>
+<div class="page-meta">
+<span class="page-stage score-seedling" title="review score: 3" role="img" aria-label="seedling">🌱</span>
+<span class="page-tags">tags: <a class="tag" href="tag-foreverhaven"><span class="foreverhaven">foreverhaven</span></a> <a class="tag" href="tag-fiction"><span class="fiction">fiction</span></a></span>
+<span class="page-mtimes">updated: <time datetime="2026-12-28T13:16">2026-12-28 Mon 13:16</time>, <time datetime="2026-12-21T22:30">2026-12-21 Mon 22:30</time></span>
+</div>
+<p>
+Let's be quiet now, okay? Or else they'll hear us. Let's &ndash; okay, go with me here &ndash; let's close our lips, and slow down our breathing, and settle our shoes into the floor as best we can. Okay, good, good. We need to <i>not make a noise</i> for a bit, yeah? Mama's trying to listen, and so are the ghosts. We want Mama to hear the ghosts before they hear her.
+</p>
+
+<p>
+There. Look: Mama's right ear's twitching. Means she's nervous. Well, means <i>I'm</i> nervous, really, she picks up on it. She's a fearless girl, but all the courage in the world can't help her fix <i>my</i> mood, you know? That's just how that goes.
+</p>
+
+<p>
+Oh, okay. Look at the rafters. No, <i>I've</i> looked at them already, I'm telling <i>you</i> to. This attic's got plenty of dark corners, but if they're here, the rafters are where they'd go.
+xs
+Why? Oh, because of the wood. Dead cells, you know?
+</p>
+
+<p>
+Yes, I know I call them <i>ghosts</i> in the website, but they aren't, exactly. I suppose that's the best I could come up with when I was deciding what to call them, and it's good enough to be going on with, but it's not quite right, yeah? It bothers me. Yes, they have a will, and yes they arise when something dies, and sure they bear animus to the thing that killed them, but it's weird, okay? It's weird. I mean, if I'm being honest, I went with <i>ghosts</i> to give the victims a little dignity. Literally everything else I came up with was kind of humiliating. Disrespectful. Except for, like, <i>souls of the dead</i>, but that one wigs people out, obviously.
+</p>
+
+<p>
+Come on, after me, step carefully. Look, I'm going ahead, put your feet where I put them.
+</p>
+
+<p>
+<i>There</i> we go. Hear that? the growling? No, not Mama, <i>underneath</i>. It sounds like an echo, doesn't it? &ndash; muddy. Now. Step back.
+</p>
+
+<p>
+You can't hear it, can you? Weird, right?
+</p>
+
+<p>
+Okay, now: do you smell that? That's the signature, yeah. Yeah, it smells like <i>literal</i> shit. Sulfurous shit. Meat gives you disulfide farts, now you know.
+</p>
+
+<p>
+This could be so much easier if I had less inconvenient morals about these things; a little guy like this would go right up in flames if you light a match. But that's not how I do things, you hear me? And don't go spreading that around, because if you don't place it right you just make them angry. <i>Whatever</i>, "angry", you get it. Look, <i>I</i> still won't do it, even though I can, okay? If I let it be that easy, then everybody gets more okay with bringing more of them into existence. You've got to be a little TDT about these things, look at your effects on the <i>system</i>. They're scary and dangerous and inconvenient, and that's a good thing in the big picture because we don't want them to arise at all, so it's a good thing they're unpleasant.
+</p>
+
+<p>
+Also. I can't shake the idea that. Um. that it hurts them. I don't know. When they die by fire it sounds like screaming. What can I tell you? I spook easy.
+</p>
+
+<hr />
+
+<p>
+Nobody cares about these guys. Souls of dead things. They're still debating whether we should even be calling them <i>souls</i>. But whatever, we figured out that they exist, whatever they are! They're not just imprints and impressions. You can negotiate with them, and that's as good as I need to treat something as, like, <i>agentic</i>. I mean as a <i>moral patient</i>. I wish more people cared about them that way.
+</p>
+
+<p>
+How do they work? Oh boy. I'm going to gloss this for you, okay? Lies told to children type shit.
+</p>
+
+<p>
+So here goes: <i>language</i> is part of <i>physics</i>. Not, like, English, but the <i>generator</i> for English. The seed crystals, if you will. Look, it's been a decade and a lot of linguists are <i>still</i> kind of homicidally angry about, like, the most basic shit. I will <i>absolutely</i> get pieces of it wrong, so why bother asking me? I'm just the technician. If I say "seed crystal" three more times and run away cutely, will you let me off the hook and go Wikipedia it yourself?
+</p>
+
+<p>
+Right, of course you've already tried the Wikipedia. Yes, I <i>know</i> it's unreadable, you would not <i>believe</i> the edit wars &ndash; yes, you've seen the talk page, of course you have. Okay, so what am I even explaining this bit for?
+</p>
+
+<p>
+Look, here's the part I actually care about: <i>everything</i> has a language. Or, well, every eukaryotic cell does, anyway. And some fungi, but. Well. Let's just ignore the fungi, they're above my pay grade. Something something mitochondria are kind of like RAM, something something entrainment. Anyway the upshot is that basically nowhere on Earth's crust has any <i>real</i> randomness left in it. It's all too haunted. It only looked random for a while because, well, we didn't need or even know about real randomness until relatively recently, right? We went looking, and we found, well, <i>souls</i>.
+</p>
+
+<p>
+Oh, boy, I wish I could tell you about the time the Cloudflare lava lamp room hired a new cleaner and the guy was vegan and didn't know he needed to tell anybody. <i>Nobody</i> knew he needed to tell anybody yet, ha! Yeah, I was there for that one! Oh shit, Chatham House, though, please, and, like, I'm not telling you what they're doing about it now. Legitimate security concern: guy walks in who's only been eating spearfish and potatoes and, like, CRISPR'ed vervain, for the past month straight&hellip;not that that would work. That's just a fake example exploit I came up with so I wouldn't come up with an <i>actual</i> exploit that would <i>actually</i> work in conversation. Sometimes that's just what planning ahead looks like. I blab, I know myself.
+</p>
+
+<p>
+Yes, as far as we can tell, they've always been around. I mean, I knew that, I have the affinity, but obviously I didn't <i>know</i>-know until the whole Beyond thing.
+</p>
+
+<hr />
+
+<p>
+Okay, so have you clicked through to the Wikipedia <i>references</i>? Okay, good, we can skip ahead. I do not understand any better than you do. It is <i>weird</i>, yes. I can make the right explanatory noises at you, but they're all bullshit. We don't get it, and I'll pay you $10,000 if you can find me somebody who <i>does</i> actually get it and can prove it to my satisfaction. If we knew why the lab-grown stuff is so much <i>more</i> haunted, we'd know the whole thing; we'd have the key to <i>amplification</i>, and if we had that we'd have the volume knob, hell, the whole mixer. We'd be able to reproduce, modulate, cancel whatever we wanted. Nobody can do that yet, ergo nobody gets it yet.
+</p>
+
+<p>
+Oh, my favorite theory? Factory-patterns, hands down. Yes, I think the afterimages of lab cells are just <i>really good at assembling</i> into more complex shapes. Factories beget factories? It's poetic in the right way. I think those guys are onto something.
+</p>
+
+<p>
+No idea why they end up, well, sentient. Or agentic, or whatever. Life begets life, maybe?
+</p>
+
+<p>
+<i>Step quietly, goddammit.</i>
+</p>
+
+<hr />
+
+<p>
+NO NOT THERE&ndash;
+</p>
+
+<p>
+<em>RUN--</em>
+</p>
+
+<hr />
+
+
+<p>
+Fucksake. The room's a total loss now. Are you okay? Good, you're okay. Yes, you made an idiot call, but I'm glad you corrected fast and got yourself safe.
+</p>
+
+<p>
+Yes, I am nonetheless frustrated, well spotted.
+</p>
+
+<p>
+Attics are the fucking worst for this. Wood beams, and you know what wood is really really good for? Being <i>made of dead cells</i>. The damn things <i>talk</i> to each other, did you know that?
+</p>
+
+<p>
+Did I not <i>tell</i> you to keep quiet?
+</p>
+
+<p>
+Sorry, sorry. Just. <i>Exhaling</i>. Okay.
+</p>
+
+<p>
+We have two options now.
+</p>
+
+<p>
+One: Every single beam of wood in that attic is either going to have to be burned &ndash; and any piece it touches, which probably means the whole house, if the support beams go up that high, which they probably do.
+</p>
+
+<p>
+Two: we're going to have to figure out how to give the damn thing what it wants so it'll quiet down.
+</p>
+
+<p>
+You just gave it so much bargaining power. Ugh.
+</p>
+
+<p>
+Of <i>course</i> it knows it has bargaining power? Have you not been listening? That's almost <i>all</i> it knows. That's the whole reason I've been calling them <i>ghosts</i> in the fucking website! Sorry, was my extremely clear intuition pump not clear enough for you? Oh, my mistake, jesus, I didn't realize exactly how much spelling out appears to be needed here! It's a <i>hungry ghost</i>. It is <i>hungry</i>. It <i>lacks a thing</i> and it <i>wants that thing</i> and it <i>knows you can get it</i> and it will <i>use you to get it</i>. This impulse and this capability is what it is <i>made of</i>. It is defined by <em>wanting.</em>
+</p>
+
+
+<p>
+Jesus.
+</p>
+
+<p>
+Sorry.
+</p>
+
+<p>
+You just scared me for a second there. I have a better handle on my temper normally.
+</p>
+
+<hr />
+
+<p>
+If we give it what it wants, will it go away?
+</p>
+
+<p>
+Hmm. Good question.
+</p>
+
+<p>
+It'll usually go quiet. I don't know if it goes away. They're still working on the instrumentation to figure out whether <i>quiet</i> means <i>away</i> or not. Too many confounds, yeah? Kind of tricky to even construct the question properly, or so I gather.
+</p>
+
+<hr />
+
+<p>
+Okay. Let's try that again. And no, you can't take off your damn rubber soled boots, your bare feet would be so much worse. Just be <i>quiet</i>. Don't squeak them around like you were earlier.
+</p>
+
+<hr />
+
+<p>
+Okay. Okay. Weird, but okay.
+</p>
+
+<p>
+Yeah, this sometimes happens. Usually all they want is <i>blood</i>, but sometimes you get a weird one like this. Wait, what did you think all the blood bags in the back were for? <i>No</i>, they are <i>not</i> lab grown blood, what the hell, that would be <i>such a bad idea</i>, they're from <i>paid donors</i>. Some of it's mine, too, which is good for some of the vindictive ones&hellip;okay, tangent. It's fine, we're fine. This does cheer me up a bit. <i>Sun.</i> We can do <i>sun</i>. We just gotta open up the roof, maybe tarpaulin on the ceiling under the attic for a bit&hellip;
+</p>
+
+<hr />
+
+<p>
+God, the nerve of some people. They can <i>absolutely</i> afford to live outside of the house for, what, three months? When's the equinox again? Yeah, literally like four months away. Oh, I'm sorry that my <i>literal blood</i> is so much <i>easier</i> for you to <i>pay for</i> than a little <i>vacation</i>, it's so <i>inconvenient</i> how your poltergeist is <i>nonviolent</i> and <i>kind</i> and only wants to be <i>warm and happy</i>, that must be super fucking hard for you&ndash;
+</p>
+
+<hr />
+
+<p>
+So anyway, boots debacle notwithstanding, I think this went okay! Thanks for coming out. Yeah, I'm cool to move forward with this if you are. I'm planning loosely on having you as a ridealong for like three clients a month, which should be plenty to get you started working on your own by summer.
+</p>
+
+<p>
+Also, obligatory ethical caveat. We've talked about it a little already, yeah? I don't really need you to agree with my belief structures around this whole deal, but I do try to filter out the folks who seem like they're just going to learn the match trick and fucking <i>off</i> these guys without ever even trying for the win-win. It doesn't seem like you'll do that? But I'm still going to wait a month or so before teaching you the match trick, okay? Because, like, you need to know it before starting on your own for safety reasons, I really don't want to send you out there without knowing it for emergencies, that's like, a little too dangerous and I don't want <i>that</i> on my conscience either &ndash; <i>but</i>, when you're shadowing me, I'll be there, right, haha, so it's fine, I can keep you safe and bail you out if you need. And you're not an idiot, you got safe pretty well and fast today, so I have faith you'll do just fine.
+</p>
+
+<p>
+Okay! A couple more logistical things: I tend to work Mondays, Tuesdays, and Thursdays; Wednesday I pick my kid up from school and I like long weekends. I can give you, maybe, two days notice? For when I have a gig I want you along on. Unless there's, like, an emergency, but it's totally cool to say no to those. I mean I'd be cool with you saying no to any of them, the whole thing is totally optional, barter system's great like that, right? Somebody doesn't show up, they don't get training, I don't sign off on them. Okay, so I think that's it &ndash; oh yeah, I'll also outfit you with clean gear for next time, if there is a next time.
+</p>
+
+<p>
+Does that all sound workable?
+</p>
+
+<p>
+Oh, no, yeah, absolutely take your time to think about it. Like I said, you can say no or even not now whenever, including, well, now. I'll call when I have another gig? I guess? Or wait for you to call? I'll wait for you to call.
+</p>
+<div id="outline-container-backlinks" class="outline-2">
+<h2 id="backlinks">Backlinks</h2>
+<div class="outline-text-2" id="text-backlinks">
+</div>
+<ul class="org-ul">
+<li><a href="index">Review</a></li>
+</ul>
+</div>
+</div>
+<div id="postamble" class="status">
+<script data-goatcounter="https://itihas.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</div>
+</body>
+</html>
